@@ -1,0 +1,22 @@
+{
+  "name": "cos-effect-spike",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@effect/platform-bun": "4.2.1",
+    "@effect/sql-sqlite-bun": "4.2.1",
+    "ajv": "8",
+    "effect": "4.2.1",
+    "yaml": "2"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "5"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "bun build --compile --minify src/main.ts --outfile dist/cos",
+    "dev": "bun src/main.ts"
+  }
+}
