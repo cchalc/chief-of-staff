@@ -33,13 +33,17 @@ async function main(): Promise<void> {
   const settings = readSettings()
   const layer = layersFor(settings)
 
-  if (argv[0] === "daemon") {
-    const code = await Effect.runPromise(runDaemon(settings).pipe(Effect.provide(layer), Effect.map(() => 0), Effect.catch((e) => Effect.succeed(reportFailure(e)))))
-    return finish(code)
-  }
-  if (argv[0] === "mcp") {
-    const code = await Effect.runPromise(runMcp(settings).pipe(Effect.provide(layer), Effect.map(() => 0), Effect.catch((e) => Effect.succeed(reportFailure(e)))))
-    return finish(code)
+  if (argv[0] === "daemon" || argv[0] === "mcp") {
+    const shell = (argv[0] === "daemon" ? runDaemon(settings) : runMcp(settings)) as Effect.Effect<
+      unknown,
+      unknown,
+      Env | Store | ModelProvider
+    >
+    const exit = await Effect.runPromiseExit(shell.pipe(Effect.provide(layer)))
+    // Long-running shells end by interruption (SIGTERM, or stdin closing for mcp): a clean stop.
+    if (Exit.isSuccess(exit) || !Cause.hasFails(exit.cause)) return finish(0)
+    const failed = Cause.findErrorOption(exit.cause)
+    return finish(reportFailure(Option.isSome(failed) ? failed.value : Cause.squash(exit.cause)))
   }
 
   const exit = await Effect.runPromiseExit(dispatch(argv, settings).pipe(Effect.provide(layer)))
