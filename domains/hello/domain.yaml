@@ -1,0 +1,38 @@
+# Reference pack. A note comes in, an agent drafts a one-line reply, and a human approves or
+# rejects it. It exercises intake validation, an agent station, a gate and both terminals, and is
+# what the acceptance suite drives. Real packs copy its shape.
+name: hello
+version: 1
+description: Draft a reply to a note, then ask a human before marking it done.
+mode: enforce
+approvers: [owner]
+caps:
+  max_attempts: 3
+  max_spend_usd: 0.05
+
+intake:
+  type: object
+  required: [note]
+  additionalProperties: false
+  properties:
+    note: { type: string, minLength: 1, maxLength: 2000 }
+
+stations:
+  - id: draft
+    kind: agent
+    prompt: "Write a one-line friendly reply to this note: {{payload.note}}"
+    timeout_s: 30
+  - id: approve
+    kind: gate
+    ask: Keep this reply?
+    shows: [draft]
+
+flow:
+  start: draft
+  transitions:
+    - { from: draft, on: completed, to: approve }
+    - { from: approve, on: approved, to: done }
+    - { from: approve, on: rejected, to: rejected }
+
+schedules:
+  - cron: "* * * * *"

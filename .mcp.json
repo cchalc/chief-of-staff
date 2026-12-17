@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "deciduous": {
+      "command": "deciduous",
+      "args": ["mcp"]
+    }
+  }
+}

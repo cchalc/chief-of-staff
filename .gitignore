@@ -1,0 +1,35 @@
+# Local settings and private word lists. Never tracked (see .env.example and AGENTS.md).
+.env
+.env.local
+.env.*.local
+.leak-terms.local
+
+# Dev environment state
+.devenv/
+.devenv.flake.nix
+.direnv/
+
+# Runtime state lives outside the repo ($COS_HOME); these catch strays.
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Build output (spikes and the chosen runtime)
+_build/
+deps/
+node_modules/
+dist/
+*.beam
+erl_crash.dump
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Deciduous: local database stays private, the shared graph is tracked
+.deciduous/*
+!.deciduous/config.toml
+!.deciduous/graph.json

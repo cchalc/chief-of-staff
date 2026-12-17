@@ -1,0 +1,18 @@
+# Worktrunk owns child worktrees; the primary worktree stays on main (see AGENTS.md). A new worktree
+# gets its environment before any work starts. Commands need approval once per project
+# (`wt config approvals add`), and again whenever this file changes. Each block runs in order.
+
+# Link .env.local (and the private leak-term list) to the primary worktree's files, so just,
+# direnv and the leak scan see the same settings in every worktree. One real file; nothing copied.
+[[pre-start]]
+env-local = "test -e .env.local || ! test -f {{ primary_worktree_path }}/.env.local || ln -s {{ primary_worktree_path }}/.env.local .env.local || true"
+
+[[pre-start]]
+leak-terms = "test -e .leak-terms.local || ! test -f {{ primary_worktree_path }}/.leak-terms.local || ln -s {{ primary_worktree_path }}/.leak-terms.local .leak-terms.local || true"
+
+[[pre-start]]
+env = "direnv allow"
+
+# Every merge runs the gate: `just check` (lint, tests, leak scan). There is no hosted CI yet.
+[[pre-merge]]
+check = "just check"
