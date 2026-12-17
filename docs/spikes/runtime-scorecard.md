@@ -11,7 +11,8 @@ this page and ADR-0003 are what `main` keeps.
 
 ## Rules
 
-- **Timebox:** about one working day per variant. Stop at the box and score what exists.
+- **Timebox:** about one working day per variant. Stop at the box and score what exists. (For the
+  2026-12-17 run the owner lifted the timebox: keep going until all 46 pass.)
 - **Same contract, no special cases.** A variant that needs a contract change proposes it here;
   the change applies to both or neither.
 - **Measured, not felt.** Every score cites a command output, a file, or a count.
@@ -21,72 +22,82 @@ this page and ADR-0003 are what `main` keeps.
 ## Criteria
 
 Weights sum to 100. Score each 1 (poor) to 5 (excellent); weighted total = Σ weight × score / 5.
+The definitions for criteria 3, 4, 8 and 9 were tightened on 2026-12-17, after an independent
+review found that the first scoring had counted the two variants on different bases.
 
 | # | Criterion | Weight | How it is measured |
 | :-- | :-- | --: | :-- |
 | 1 | Acceptance pass rate | 25 | `just acceptance` passing / 46 |
 | 2 | Crash and resume | 15 | The kill -9 test, run 20 times in a loop: passes / 20 |
-| 3 | Dependency stability | 15 | Count of beta, unstable or pre-1.0 modules on the critical path |
-| 4 | Agent ergonomics | 15 | Generated changes that needed a human or second-agent correction, and their causes |
+| 3 | Dependency stability | 15 | Lockfile packages on the runtime path with no stability promise for the parts used (a 0.x version, or modules tagged unstable): 0 → 5, 1–2 → 4, 3–5 → 3, 6–9 → 2, 10+ → 1 |
+| 4 | Agent ergonomics | 15 | Code errors that reached a run (compile, typecheck or test failure), not counting ones the agent caught first: 0–2 → 5, 3–5 → 4, 6–9 → 3, 10+ → 2 |
 | 5 | Size and clarity | 10 | Non-test lines of code; the core's `decide`/`transition` readable on their own |
-| 6 | CLI cold start | 5 | Median of `hyperfine --runs 20 "cos domains"` |
+| 6 | CLI cold start | 5 | Median of `hyperfine --runs 20 "cos domains"` (run with 30, head to head) |
 | 7 | Packaging for launchd | 5 | Steps from clean checkout to a single runnable artefact; artefact size |
-| 8 | MCP and REST effort | 5 | Lines and hours spent on the two surfaces |
-| 9 | Fit for later work | 5 | How naturally real domains (mail, calendars, files) and supervision would grow from it |
+| 8 | MCP and REST effort | 5 | Lines of code on the two surfaces |
+| 9 | Fit for later work | 5 | How naturally real domains (mail, calendars, files) and supervision would grow from it. No count exists yet, so both score 4 (neutral) |
 
 ## Results
 
-Measured 2026-12-17 on one laptop (arm64). Load average was about 20 throughout, from unrelated
-work, so absolute times are pessimistic. Both variants were measured under the same load.
-Branches: `spike/elixir` ([#3](https://github.com/cchalc/chief-of-staff/pull/3)) and
-`spike/effect` ([#2](https://github.com/cchalc/chief-of-staff/pull/2)), both draft and never
+Measured 2026-12-17 on one laptop (arm64). Load average was 11 to 28 throughout, from unrelated
+work, so absolute times are pessimistic. Both variants were measured under the same load, with
+runs interleaved. Branches: `spike/elixir` ([#3](https://github.com/cchalc/chief-of-staff/pull/3))
+and `spike/effect` ([#2](https://github.com/cchalc/chief-of-staff/pull/2)), both draft and never
 merged. Each variant's `spikes/<variant>/NOTES.md` holds its build steps, dependency list and
 agent log.
 
 | # | Criterion | Weight | Elixir | Effect | Evidence |
 | :-- | :-- | --: | :-- | :-- | :-- |
-| 1 | Acceptance pass rate | 25 | 5 | 5 | Both 46/46 on independent re-runs. Elixir once failed the concurrent-tick test during its build (45/46 at a load average of about 20), and passed in every later full run |
+| 1 | Acceptance pass rate | 25 | 5 | 5 | Five interleaved full runs each: Elixir 5 × 46/46, Effect 5 × 46/46. While it was being built, Elixir once failed the concurrent-tick test (45/46) under load; it passed in every later run. A full run takes about 4 minutes for Elixir and about 1 for Effect |
 | 2 | Crash and resume | 15 | 5 | 5 | The kill -9 test, 20 consecutive runs: Elixir 20/20, Effect 20/20 |
-| 3 | Dependency stability | 15 | 4 | 2 | Elixir: no beta or unstable modules; three pre-1.0 libraries (`ecto_sqlite3` 0.27, `exqlite` 0.44, `ex_json_schema` 0.11). Effect: about 10 modules tagged unstable on the critical path (HTTP server, HttpApi, MCP server, SQLite driver, Bun platform) |
-| 4 | Agent ergonomics | 15 | 4 | 3 | Elixir: 3 code failures reached a run (a module attribute held functions, Logger wrote to stdout, SQLite pool lock), plus 3 rewrites the agent caught before running. Effect: 11 code corrections, 4 of them stale or guessed Effect 4 APIs. Effect reached 46/46 in about 30 minutes, Elixir in about 60 (Elixir also wrote 12 unit tests) |
-| 5 | Size and clarity | 10 | 3 | 4 | Non-test code: Elixir 2,188 lines (`lib/`, including a hand-rolled MCP server and pack-graph checks), Effect 1,490 lines (`src/`). Both cores are pure `decide`/`transition`/fold with no I/O; only Elixir's has unit tests |
-| 6 | CLI cold start | 5 | 2 | 5 | `hyperfine --warmup 3 --runs 30`, `cos domains`, run head to head: Elixir median 827 ms (min 369), Effect median 150 ms (min 97) |
+| 3 | Dependency stability | 15 | 2 | 3 | Elixir: 9 of 34 packages. Seven are 0.x on the core path (`ecto_sqlite3` 0.27, `exqlite` 0.44, `ex_json_schema` 0.11, `yamerl` 0.10, `websock` 0.5) or under Jido at the agent step (`zoi`, `splode`, `time_zone_info`, `multigraph`), plus 2 build-only (not counted). Effect: 3 of 17 packages (`effect`, `@effect/sql-sqlite-bun`, `@effect/platform-bun`) host the 11 unstable module imports, covering the HTTP server, HttpApi, the MCP server and the SQLite driver. No 0.x packages |
+| 4 | Agent ergonomics | 15 | 4 | 3 | Code errors that reached a run: Elixir 3 (a module attribute held functions, Logger wrote to stdout, SQLite pool lock), Effect 9, 4 of them stale or guessed Effect 4 APIs. Caught by the agent first, not counted: Elixir 3, Effect 2. Whole build windows: Effect about 33 minutes, Elixir about 68 (Elixir also wrote 12 unit tests; it did not record when it first reached 46/46) |
+| 5 | Size and clarity | 10 | 3 | 4 | Non-test code: Elixir 2,188 lines (`lib/`), Effect 1,490 lines (`src/`). Both cores are pure `decide`/`transition`/fold with no I/O; only Elixir's has unit tests |
+| 6 | CLI cold start | 5 | 2 | 5 | `hyperfine --warmup 3 --runs 30`, `cos domains`, run head to head: Elixir median 827 ms (min 369), Effect median 150 ms (min 97). An earlier 20-run pass in each variant's measurement gave means of 969 ms and 215 ms |
 | 7 | Packaging for launchd | 5 | 4 | 5 | Elixir: `MIX_ENV=prod mix release` gives a 32 MB self-contained release, plus a 12-line launcher script. Effect: `bun build --compile` gives one 86 MB executable |
-| 8 | MCP and REST effort | 5 | 3 | 4 | Elixir: Bandit + Plug for REST and a hand-rolled MCP server (152 lines, after reviewing the Elixir MCP libraries). Effect: library MCP server and HttpApi (86-line `mcp.ts`), both unstable modules |
-| 9 | Fit for later work | 5 | 5 | 4 | Judgment: OTP supervision and Oban durable jobs suit long-lived watchers (mail, calendar, files) and retries. TypeScript has the larger integration ecosystem, but its durable-execution path (`effect/workflow` with `effect/cluster`) is unstable. The trial used only the in-memory engine, which is not crash-durable; the cluster engine was not tried |
-| | **Weighted total** (Σ weight × score / 5) | 100 | **84** | **81** | |
+| 8 | MCP and REST effort | 5 | 3 | 4 | Elixir: 223 lines (hand-rolled MCP `mcp.ex` 152, chosen over the Elixir MCP libraries; Bandit + Plug `rest.ex` 71). Effect: about 159 lines (library MCP server `mcp.ts` 86; HttpApi in `daemon.ts`, about 73), on unstable modules |
+| 9 | Fit for later work | 5 | 4 | 4 | Neutral; see the criterion. For: OTP supervision and Oban durable jobs suit long-lived watchers. For TypeScript: the larger integration ecosystem. Against Effect: its durable-execution path (`effect/workflow` with `effect/cluster`) is unstable, and the trial used only the non-durable in-memory engine |
+| | **Weighted total** (Σ weight × score / 5) | 100 | **77** | **84** | |
 
 ## Findings beyond the criteria
 
 - **Durability came from the design, not the runtime.** Both variants pass the crash and lease
-  tests through the ADR-0002 event log, unique completion index and lease. Elixir uses Oban only
-  to fire ticks on a schedule; Effect uses an in-process `Schedule`. Neither needed a workflow
-  engine.
+  tests because of the append-only event log and lease (ADR-0002) and the unique completion index
+  (`events_once` in `schemas/store.sql`, required by `docs/cli-contract.md`). Elixir uses Oban
+  only to fire ticks on a schedule; Effect uses an in-process `Schedule`. Neither needed a
+  workflow engine.
 - **One fail-open reading, found by probing both binaries on cases the suite does not cover:**
   `cos kill off --as stranger`, where `stranger` is in no pack's `approvers`. Elixir refuses it
   (exit 6). Effect allows it (exit 0), so any made-up human id can lift a kill. The contract defines
-  a human id as an approver, so Elixir's reading is the correct one. This is a gap in the suite.
-- **Other divergent readings** (same probe), all places the contract is silent:
+  a human id as an approver, so Elixir's reading is the correct one. This is a gap in the suite,
+  and a defect the Effect code must fix before it is kept.
+- **Readings that differ where the contract is silent** (same probe):
 
   | Case | Elixir | Effect |
   | :-- | :-- | :-- |
   | Actor recorded for an MCP intake | `human:cli` | `agent:mcp` |
   | Actor on `item.done` after an approval | `human:owner` | `system` |
-  | Unparseable `--payload` | exit 2 | exit 2 |
 
+  Both exit 2 on an unparseable `--payload`.
 - **Contract issues** both agents raised, with the reading each chose: when shadow mode
   suppresses `tick.completed` for a domain or item scope; that `status`, `events` and `gate` load
   packs, so a bad pack exits 7 for them too; the REST error codes; that a non-directory
   `COS_DOMAIN_PATHS` entry exits 7; and that `COS_TICK_INTERVAL_MS` grows the `ticks` stream on
   every interval. The suite was not changed during the spike.
-- **Lockfile hygiene:** the Effect variant's `bun.lock` was resolved through a private registry
-  proxy and its tarball hosts rewritten to the public registry (integrity hashes unchanged). Only
-  `registry.npmjs.org` appears in it. Re-resolve from a public network before depending on it.
+- **Lockfile hygiene:** the Effect variant's `bun.lock` was resolved through a non-public registry
+  mirror, then rewritten to public registry URLs (integrity hashes unchanged). Only
+  `registry.npmjs.org` appears in it. Re-resolve it from a public network before depending on it.
 
 ## What would change the result
 
-- If a fast CLI matters most (cold start is weighted 5), Effect wins that row by 5x. For Elixir,
-  the fix is a thin client: `cos` talks to the running daemon over the localhost socket instead of
-  booting the BEAM per call. That is a contract-neutral change, but it is unbuilt.
-- If Effect's HTTP, MCP and SQL modules reach stable, criterion 3 rises to 4 and Effect leads,
-  87 to 84.
+- **How dependency stability is counted.** Counting Effect's 11 unstable modules instead of its 3
+  packages scores Effect 1 there: Effect 78, Elixir 77. Leaving out the four packages that only
+  Jido pulls in scores Elixir 3: Effect 84, Elixir 80.
+- **Cold start.** Made irrelevant for Elixir by a thin client (`cos` talking to the running daemon
+  instead of booting the BEAM per call), Elixir's criterion 6 rises to 5 and it reaches 80. The
+  thin client is not built.
+- **Criterion 9.** It is the only criterion that would favour Elixir on judgment. Scoring Elixir 5
+  and Effect 3 there gives Effect 83, Elixir 78.
+- **Combined.** Elixir leads only when several of these go its way at once. For example, module
+  counting, a thin client and criterion 9 in its favour give Elixir 81 and Effect 77.
+- **Effect's unstable modules going stable** raises Effect's criterion 3 to 4 or 5.

@@ -20,4 +20,4 @@ All notable changes to this project are documented here. The format follows
 - deciduous 1.2.0 (stock `init --claude --no-server`): decision graph in `.deciduous/graph.json`,
   Claude Code commands and hooks, and its MCP server in `.mcp.json`.
 - Runtime spike results: the scorecard is filled in for the Elixir/OTP and Effect TS variants (both
-  46/46), and ADR-0003 has the results and a recommendation (still Proposed).
+  46/46), and ADR-0003 has the results and recommends Effect 4 on Bun (still Proposed).

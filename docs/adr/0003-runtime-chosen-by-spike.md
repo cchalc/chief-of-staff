@@ -2,7 +2,6 @@
 
 **Status:** Proposed
 **Date:** 2026-12-16
-**Amended:** 2026-12-17: spike results and a recommendation added; awaiting the owner's decision
 **Supersedes:** none
 **Superseded by:** none
 
@@ -28,7 +27,7 @@ in how stable those parts are.
 
 ## Decision
 
-Pending the spike. The spike:
+Pending the owner's decision on the results below. The spike:
 
 1. Builds the same thin slice twice, against the same contracts (`docs/cli-contract.md`,
    `schemas/`, `domains/hello/`):
@@ -49,29 +48,35 @@ Full evidence is in [`docs/spikes/runtime-scorecard.md`](../spikes/runtime-score
 spike branches are draft PRs [#3](https://github.com/cchalc/chief-of-staff/pull/3) (Elixir) and
 [#2](https://github.com/cchalc/chief-of-staff/pull/2) (Effect).
 
-- Both variants pass all 46 acceptance tests, and both pass the kill -9 resume test 20 times out
-  of 20. The event log, unique completion index and lease from ADR-0002 gave durability in both;
-  neither needed a workflow engine.
-- Weighted score: **Elixir 84, Effect 81**.
-- Effect wins on CLI cold start (median 150 ms against 827 ms), code size (1,490 lines against
-  2,188), single-binary packaging, and time to green (about 30 minutes against 60).
-- Elixir wins on dependency stability (no unstable modules, against about 10 for Effect) and on
-  fewer agent corrections (3 against 11). It also read the contract fail-closed where Effect did
-  not: Effect let a human id that is in no pack's `approvers` lift a kill.
+- Both variants pass all 46 acceptance tests in five interleaved full runs, and both pass the
+  kill -9 resume test 20 times out of 20. Durability came from ADR-0002's event log and lease and
+  the store's unique completion index; neither needed a workflow engine.
+- Weighted score: **Effect 84, Elixir 77**. Effect leads under every single variation of the
+  scoring the scorecard lists. Elixir leads only when several go its way at once.
+- Effect wins on CLI cold start (median 150 ms against 827 ms), fewer unstable or pre-1.0
+  packages (3 against 9), code size (1,490 lines against 2,188) and single-binary packaging.
+- Elixir wins on agent errors that reached a run (3 against 9), and it read the contract
+  fail-closed where Effect did not: Effect let a human id that is in no pack's `approvers` lift a
+  kill.
+- Effect's instability is concentrated: its 3 unstable packages carry the HTTP server, the MCP
+  server and the SQLite driver.
 
 ### Recommendation (for the owner to accept or reject)
 
-Adopt **Elixir/OTP**: Ecto + SQLite for the store, Oban Lite + Cron for schedules, Bandit + Plug
-for REST, a small in-house MCP server, and Jido 2.4.x only at the agent step. Do these first:
+Adopt **Effect 4 on Bun**, keeping durability in the event log rather than `effect/workflow`. Do
+these first:
 
-1. Make `cos` a thin client of the running daemon (falling back to direct store access when the
-   daemon is down), so the CLI does not boot the BEAM on every call.
-2. Tighten the contract and the suite where the variants diverged (see the scorecard's findings),
-   starting with a test that a non-approver human cannot lift a kill.
-3. Remove Bun and Node from `devenv.nix`.
+1. Fix the fail-open reading, and add the missing acceptance test that a non-approver human cannot
+   lift a kill or relax a mode.
+2. Keep the unstable modules (HTTP, MCP, SQL driver) behind the shells' ports, pin Effect's minor
+   version, and upgrade it deliberately with the acceptance suite as the gate.
+3. Tighten the contract where the variants diverged (see the scorecard's findings).
+4. Re-resolve `bun.lock` from the public registry.
+5. Remove Elixir from `devenv.nix`.
 
-Choose Effect instead if a fast standalone CLI and TypeScript integrations outweigh dependency
-stability. In that case, fix the kill-lifting reading first and pin Effect's minor version.
+Choose **Elixir/OTP** instead if the actor model and OTP supervision of many long-lived watchers
+matter more than the scored criteria. In that case, build the thin-client CLI first (it closes the
+cold-start gap), and accept the 0.x SQLite, YAML and JSON-Schema libraries.
 
 ## Options considered
 

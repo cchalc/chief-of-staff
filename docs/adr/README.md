@@ -20,4 +20,4 @@ See [`.agents/behaviors/decision-recording/`](../../.agents/behaviors/decision-r
 | :-- | :-- | :-- | :-- |
 | [0001](0001-record-architecture-decisions.md) | Record architecture decisions | Accepted | 2026-12-16 |
 | [0002](0002-functional-core-event-log-cli-first.md) | Functional core, append-only event log, CLI-first shells | Accepted | 2026-12-16 |
-| [0003](0003-runtime-chosen-by-spike.md) | Choose the runtime by a two-variant spike (results in; recommends Elixir/OTP) | Proposed | 2026-12-17 |
+| [0003](0003-runtime-chosen-by-spike.md) | Choose the runtime by a two-variant spike | Proposed | 2026-12-16 |
