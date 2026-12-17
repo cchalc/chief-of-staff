@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# cos: launcher for the Elixir/OTP spike. Execs the Mix release built from this directory, so the
+# BEAM replaces this shell (same PID: signals and kill reach the runtime itself). Paths are
+# relative to this file. Build the release first: MIX_ENV=prod mix release (in spikes/elixir).
+set -eu
+here="$(cd "$(dirname "$0")" && pwd)"
+rel="$here/../_build/prod/rel/cos"
+if [ ! -x "$rel/bin/cos" ]; then
+  echo "cos: release not built; run 'MIX_ENV=prod mix release' in $here/.." >&2
+  exit 1
+fi
+exec "$rel/bin/cos" eval 'Cos.CLI.main()' "$@"
