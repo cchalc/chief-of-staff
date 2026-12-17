@@ -1,6 +1,1934 @@
 {
-  "edges": {},
-  "nodes": {},
+  "edges": {
+    "06e468428a8f925b295a": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:51.612136-07:00",
+      "edge_id": "06e468428a8f925b295a",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "Effect variant of the spike",
+      "to_change_id": "ebba04e5-5d75-4e67-bae1-c4baccca8bae",
+      "weight": 1.0
+    },
+    "0b95ec15832d8ceb1fc1": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:22.093446-07:00",
+      "edge_id": "0b95ec15832d8ceb1fc1",
+      "edge_type": "leads_to",
+      "from_change_id": "6b6d0d08-10d1-42be-b3f7-f2d0cb52160a",
+      "rationale": "store builds on the core",
+      "to_change_id": "e488bbd6-fee7-4692-8859-364e0efa740f",
+      "weight": 1.0
+    },
+    "0c82d566a231b4cc32fa": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:22.277424-07:00",
+      "edge_id": "0c82d566a231b4cc32fa",
+      "edge_type": "leads_to",
+      "from_change_id": "e488bbd6-fee7-4692-8859-364e0efa740f",
+      "rationale": "shells build on the store",
+      "to_change_id": "df6b451c-7c23-4ed4-a425-cead2b037466",
+      "weight": 1.0
+    },
+    "0e8253edbf556b57766e": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:21.604343-07:00",
+      "edge_id": "0e8253edbf556b57766e",
+      "edge_type": "chosen",
+      "from_change_id": "3f2cb931-bf30-4dbf-9306-b55f53658cd5",
+      "rationale": "durable, auditable, callable from any harness, runtime-neutral",
+      "to_change_id": "307c49fb-4c43-45a6-9319-62093907474b",
+      "weight": 1.0
+    },
+    "0ee81d2e9e5b49ef6a8e": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:50.154127-07:00",
+      "edge_id": "0ee81d2e9e5b49ef6a8e",
+      "edge_type": "leads_to",
+      "from_change_id": "f4c8803e-2f41-480b-8614-3ac985976f5a",
+      "rationale": "the stated alternative",
+      "to_change_id": "5032c24e-679f-4c00-bc07-829c1333e5b0",
+      "weight": 1.0
+    },
+    "0f5cdb82f2e1cba979b8": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:48.857652-07:00",
+      "edge_id": "0f5cdb82f2e1cba979b8",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "Effect variant of the spike",
+      "to_change_id": "157869e6-1891-4c6e-9909-4d342eb25a3f",
+      "weight": 1.0
+    },
+    "1256294f5942e2d54d75": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:50.444677-07:00",
+      "edge_id": "1256294f5942e2d54d75",
+      "edge_type": "leads_to",
+      "from_change_id": "1e0a2add-983e-449b-9cf6-be7d35f638b7",
+      "rationale": "must fix the fail-open reading first",
+      "to_change_id": "5430e4f6-f7c0-4b93-adeb-d3852f20c9f1",
+      "weight": 1.0
+    },
+    "1370c76c3e105b74bcee": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:23.079530-07:00",
+      "edge_id": "1370c76c3e105b74bcee",
+      "edge_type": "leads_to",
+      "from_change_id": "2b60d8f7-9af5-4ebf-8237-b7b2138767a2",
+      "rationale": "measured result",
+      "to_change_id": "f05434ee-2997-4dff-9282-b60957d2c608",
+      "weight": 1.0
+    },
+    "13d7a50d8908ea08246d": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:41.988950-07:00",
+      "edge_id": "13d7a50d8908ea08246d",
+      "edge_type": "rejected",
+      "from_change_id": "ded32dce-cb96-4e77-afaa-7f3e9c07d9bf",
+      "rationale": "two toolchains for one person",
+      "to_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "weight": 1.0
+    },
+    "14362c91a7db354dbbea": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:49.361338-07:00",
+      "edge_id": "14362c91a7db354dbbea",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "Effect variant of the spike",
+      "to_change_id": "6d7826cd-4670-45f7-be37-f8c5de3d806a",
+      "weight": 1.0
+    },
+    "16d64c6c4e342b3e3701": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:30.772731-07:00",
+      "edge_id": "16d64c6c4e342b3e3701",
+      "edge_type": "chosen",
+      "from_change_id": "af76d662-38d7-4dd0-9ff9-b8fa87978cc3",
+      "rationale": "a local gate; no hosted CI",
+      "to_change_id": "bf81ef61-a06c-465f-9397-bbaac3eeaa30",
+      "weight": 1.0
+    },
+    "17528ca840921c3c235b": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:29.097051-07:00",
+      "edge_id": "17528ca840921c3c235b",
+      "edge_type": "leads_to",
+      "from_change_id": "d44da93a-c45e-4f3a-83c3-4678f3337a3a",
+      "rationale": "evidence for the scorecard",
+      "to_change_id": "8bf882ce-a393-45a9-9210-d063b28c1adc",
+      "weight": 1.0
+    },
+    "17da89ca2c276ff4e408": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:32.407998-07:00",
+      "edge_id": "17da89ca2c276ff4e408",
+      "edge_type": "leads_to",
+      "from_change_id": "bf81ef61-a06c-465f-9397-bbaac3eeaa30",
+      "rationale": "implements the gate",
+      "to_change_id": "d93962fe-254b-451f-a7d8-c4b17d629710",
+      "weight": 1.0
+    },
+    "19b2da90aa6643072e39": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:11.655078-07:00",
+      "edge_id": "19b2da90aa6643072e39",
+      "edge_type": "rejected",
+      "from_change_id": "bcd00b34-214e-4717-b322-440ead6f2ecb",
+      "rationale": "exqlite NIF cannot load from an escript",
+      "to_change_id": "c6744170-36ad-4224-a6b4-1b1ecf998f90",
+      "weight": 1.0
+    },
+    "1bb433197a1e20a13dd1": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:10.292347-07:00",
+      "edge_id": "1bb433197a1e20a13dd1",
+      "edge_type": "leads_to",
+      "from_change_id": "7781d86e-3306-48b5-bb6c-f8ec53e11634",
+      "rationale": "approach to recording decisions",
+      "to_change_id": "8d42ee10-03b0-4cf2-8674-d56cbb624fdd",
+      "weight": 1.0
+    },
+    "1c8b5305a22e5127b682": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:56.401817-07:00",
+      "edge_id": "1c8b5305a22e5127b682",
+      "edge_type": "leads_to",
+      "from_change_id": "157869e6-1891-4c6e-9909-4d342eb25a3f",
+      "rationale": "found while pinning deps",
+      "to_change_id": "c51adc90-7820-4061-8102-619f49f9d527",
+      "weight": 1.0
+    },
+    "1eddd802b944a031fd0a": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:51.420076-07:00",
+      "edge_id": "1eddd802b944a031fd0a",
+      "edge_type": "leads_to",
+      "from_change_id": "92883db8-5f94-4b26-9d18-98aae6e9a29c",
+      "rationale": "tighten the contract first",
+      "to_change_id": "5430e4f6-f7c0-4b93-adeb-d3852f20c9f1",
+      "weight": 1.0
+    },
+    "1f6a2291a9aafaf0a981": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:04.037207-07:00",
+      "edge_id": "1f6a2291a9aafaf0a981",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "Elixir variant needs an MCP server",
+      "to_change_id": "37d5e565-6e09-4e5f-ba14-1c1f78580472",
+      "weight": 1.0
+    },
+    "21885ba7cb9eba1679bd": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:41.871929-07:00",
+      "edge_id": "21885ba7cb9eba1679bd",
+      "edge_type": "leads_to",
+      "from_change_id": "1c781944-f355-45c8-82c3-a282d913b45a",
+      "rationale": "result",
+      "to_change_id": "fe72a2de-6dd5-4d99-b2c6-fb48064082fc",
+      "weight": 1.0
+    },
+    "227f52911aa8ed4878f3": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:20.456910-07:00",
+      "edge_id": "227f52911aa8ed4878f3",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "Elixir variant of the spike",
+      "to_change_id": "7b03e88b-f91c-4ab4-90d4-3cdac7350e78",
+      "weight": 1.0
+    },
+    "234dfa9835a915563449": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:26.621736-07:00",
+      "edge_id": "234dfa9835a915563449",
+      "edge_type": "leads_to",
+      "from_change_id": "c9bf9df1-f287-4835-95ee-37d104bd4434",
+      "rationale": "Effect's readings",
+      "to_change_id": "92883db8-5f94-4b26-9d18-98aae6e9a29c",
+      "weight": 1.0
+    },
+    "2c1a7ba7d420ff61901d": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:19.719007-07:00",
+      "edge_id": "2c1a7ba7d420ff61901d",
+      "edge_type": "leads_to",
+      "from_change_id": "7781d86e-3306-48b5-bb6c-f8ec53e11634",
+      "rationale": "candidate core architecture",
+      "to_change_id": "7bfdb97c-3723-4ebe-b478-7c5da0a059e0",
+      "weight": 1.0
+    },
+    "2d3d466c44469bd53afe": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:40.018443-07:00",
+      "edge_id": "2d3d466c44469bd53afe",
+      "edge_type": "leads_to",
+      "from_change_id": "c2fcc0cf-ee95-4a96-8217-d50900052f1f",
+      "rationale": "a runtime must be chosen",
+      "to_change_id": "ded32dce-cb96-4e77-afaa-7f3e9c07d9bf",
+      "weight": 1.0
+    },
+    "2f4208ee2ade0f2db58a": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:17.284625-07:00",
+      "edge_id": "2f4208ee2ade0f2db58a",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "Elixir variant of the spike",
+      "to_change_id": "e488bbd6-fee7-4692-8859-364e0efa740f",
+      "weight": 1.0
+    },
+    "30948d2208ad56e88a1b": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:28.699735-07:00",
+      "edge_id": "30948d2208ad56e88a1b",
+      "edge_type": "leads_to",
+      "from_change_id": "c9bf9df1-f287-4835-95ee-37d104bd4434",
+      "rationale": "evidence for the scorecard",
+      "to_change_id": "8bf882ce-a393-45a9-9210-d063b28c1adc",
+      "weight": 1.0
+    },
+    "344b5888c7074df2cf80": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:34.655067-07:00",
+      "edge_id": "344b5888c7074df2cf80",
+      "edge_type": "chosen",
+      "from_change_id": "a4397c0a-a6a2-4f16-9bec-aad0e9dfc98d",
+      "rationale": "same definitions and bands for both variants",
+      "to_change_id": "339b5fdd-e1e6-4f26-811b-3623392a8380",
+      "weight": 1.0
+    },
+    "3544d0681d5810114664": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:53.959833-07:00",
+      "edge_id": "3544d0681d5810114664",
+      "edge_type": "chosen",
+      "from_change_id": "0b7fa2c3-2572-4216-8feb-c2847e5b3574",
+      "rationale": "accepted by the owner before the first push",
+      "to_change_id": "906b3b01-e04a-4262-b31d-aa4721677829",
+      "weight": 1.0
+    },
+    "35de7968de87f8d3ff0b": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:28.077271-07:00",
+      "edge_id": "35de7968de87f8d3ff0b",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "the spike's final step is scoring",
+      "to_change_id": "8bf882ce-a393-45a9-9210-d063b28c1adc",
+      "weight": 1.0
+    },
+    "36a3fa02300ca4412ce5": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:55.033555-07:00",
+      "edge_id": "36a3fa02300ca4412ce5",
+      "edge_type": "leads_to",
+      "from_change_id": "906b3b01-e04a-4262-b31d-aa4721677829",
+      "rationale": "implements the exception",
+      "to_change_id": "04ed7614-83b2-478d-9b69-7bc1de7f1671",
+      "weight": 1.0
+    },
+    "37d8e2197b92c07f1729": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:29.343649-07:00",
+      "edge_id": "37d8e2197b92c07f1729",
+      "edge_type": "leads_to",
+      "from_change_id": "1e0a2add-983e-449b-9cf6-be7d35f638b7",
+      "rationale": "evidence for the scorecard",
+      "to_change_id": "8bf882ce-a393-45a9-9210-d063b28c1adc",
+      "weight": 1.0
+    },
+    "3a855c39d921ccee9e6f": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:19.953802-07:00",
+      "edge_id": "3a855c39d921ccee9e6f",
+      "edge_type": "leads_to",
+      "from_change_id": "7781d86e-3306-48b5-bb6c-f8ec53e11634",
+      "rationale": "candidate core architecture",
+      "to_change_id": "84d4f881-a40e-4e94-a66a-cc0787bb99b3",
+      "weight": 1.0
+    },
+    "3b607c0586208cd9ca30": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:43.211232-07:00",
+      "edge_id": "3b607c0586208cd9ca30",
+      "edge_type": "leads_to",
+      "from_change_id": "fe72a2de-6dd5-4d99-b2c6-fb48064082fc",
+      "rationale": "ready to merge",
+      "to_change_id": "b1e08cf2-f3e1-498d-b877-63e6a09ddb39",
+      "weight": 1.0
+    },
+    "3c6bc76f92582643ae26": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:52.004934-07:00",
+      "edge_id": "3c6bc76f92582643ae26",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "Effect variant of the spike",
+      "to_change_id": "76c7c9d5-90af-411d-a4a5-b7114839dbd1",
+      "weight": 1.0
+    },
+    "3d2cc4598757f2435b65": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:10.410837-07:00",
+      "edge_id": "3d2cc4598757f2435b65",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "Elixir variant needs a runnable artefact",
+      "to_change_id": "d2dcad60-e935-4f5f-87ba-20b1fef52321",
+      "weight": 1.0
+    },
+    "42aac03ee6bc493e5b6c": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:39.504645-07:00",
+      "edge_id": "42aac03ee6bc493e5b6c",
+      "edge_type": "leads_to",
+      "from_change_id": "704e2ccf-e989-4712-96b5-39c4401dff9c",
+      "rationale": "second review round",
+      "to_change_id": "5e4fd2ac-41c7-4e41-8658-7624794c1990",
+      "weight": 1.0
+    },
+    "4fb4a5a5cfa356978502": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:22.144426-07:00",
+      "edge_id": "4fb4a5a5cfa356978502",
+      "edge_type": "rejected",
+      "from_change_id": "84d4f881-a40e-4e94-a66a-cc0787bb99b3",
+      "rationale": "ties the data model to a runtime before ADR-0003",
+      "to_change_id": "307c49fb-4c43-45a6-9319-62093907474b",
+      "weight": 1.0
+    },
+    "53cb111cdeec4862af0f": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:22.340762-07:00",
+      "edge_id": "53cb111cdeec4862af0f",
+      "edge_type": "rejected",
+      "from_change_id": "1c9484c7-c5ae-4fae-a0ac-06091f6a8bf7",
+      "rationale": "no history or hash chain; crash recovery is guesswork",
+      "to_change_id": "307c49fb-4c43-45a6-9319-62093907474b",
+      "weight": 1.0
+    },
+    "55f11bc253172fb2df5c": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:11.268927-07:00",
+      "edge_id": "55f11bc253172fb2df5c",
+      "edge_type": "chosen",
+      "from_change_id": "d2dcad60-e935-4f5f-87ba-20b1fef52321",
+      "rationale": "loads the NIF; signals reach the BEAM",
+      "to_change_id": "c6744170-36ad-4224-a6b4-1b1ecf998f90",
+      "weight": 1.0
+    },
+    "57cca10f5e604a041d61": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:12.514315-07:00",
+      "edge_id": "57cca10f5e604a041d61",
+      "edge_type": "rejected",
+      "from_change_id": "8d42ee10-03b0-4cf2-8674-d56cbb624fdd",
+      "rationale": "commits do not record the road not taken",
+      "to_change_id": "983e79b6-14dd-40fc-9072-2daedbace799",
+      "weight": 1.0
+    },
+    "595316a1ccad8594f22c": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:11.705399-07:00",
+      "edge_id": "595316a1ccad8594f22c",
+      "edge_type": "leads_to",
+      "from_change_id": "7781d86e-3306-48b5-bb6c-f8ec53e11634",
+      "rationale": "approach to recording decisions",
+      "to_change_id": "e2a72201-581d-4716-9bdf-e767c9e71673",
+      "weight": 1.0
+    },
+    "5a52573cdd0de452f6e6": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:56.573080-07:00",
+      "edge_id": "5a52573cdd0de452f6e6",
+      "edge_type": "leads_to",
+      "from_change_id": "d93962fe-254b-451f-a7d8-c4b17d629710",
+      "rationale": "the leak scan caught the mirror host",
+      "to_change_id": "c51adc90-7820-4061-8102-619f49f9d527",
+      "weight": 1.0
+    },
+    "616bf6071fe0fe81ea33": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:41.139781-07:00",
+      "edge_id": "616bf6071fe0fe81ea33",
+      "edge_type": "chosen",
+      "from_change_id": "9bac540d-1f3e-4845-a9a9-d558119f89e5",
+      "rationale": "the owner asked for strong evidence; both candidates fit ADR-0002",
+      "to_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "weight": 1.0
+    },
+    "63692f66fd2ff76d16ad": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:12.055688-07:00",
+      "edge_id": "63692f66fd2ff76d16ad",
+      "edge_type": "chosen",
+      "from_change_id": "1d5b4f49-4744-463b-b97b-41900692e18a",
+      "rationale": "ADRs for durable arguments, deciduous for session reasoning",
+      "to_change_id": "983e79b6-14dd-40fc-9072-2daedbace799",
+      "weight": 1.0
+    },
+    "63b9ee83d2a1a61dabf2": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:55.821750-07:00",
+      "edge_id": "63b9ee83d2a1a61dabf2",
+      "edge_type": "leads_to",
+      "from_change_id": "04ed7614-83b2-478d-9b69-7bc1de7f1671",
+      "rationale": "result",
+      "to_change_id": "c5e5c9f9-bd6f-4991-b4a7-1c4d01f2d60a",
+      "weight": 1.0
+    },
+    "6bc99ecae76777412c68": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:46.060455-07:00",
+      "edge_id": "6bc99ecae76777412c68",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "changes how the spike runs",
+      "to_change_id": "260d7858-01c3-4228-8e95-acaf02858b67",
+      "weight": 1.0
+    },
+    "6da89e6421e4d1b56394": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:39.853134-07:00",
+      "edge_id": "6da89e6421e4d1b56394",
+      "edge_type": "leads_to",
+      "from_change_id": "c2fcc0cf-ee95-4a96-8217-d50900052f1f",
+      "rationale": "a runtime must be chosen",
+      "to_change_id": "85894c40-65df-4f44-8815-ad8d5af52554",
+      "weight": 1.0
+    },
+    "76ec87a37b6855e2beb8": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:55.944486-07:00",
+      "edge_id": "76ec87a37b6855e2beb8",
+      "edge_type": "leads_to",
+      "from_change_id": "76c7c9d5-90af-411d-a4a5-b7114839dbd1",
+      "rationale": "measured result",
+      "to_change_id": "c9bf9df1-f287-4835-95ee-37d104bd4434",
+      "weight": 1.0
+    },
+    "7dd23cb145d3ab842d4e": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:27.858634-07:00",
+      "edge_id": "7dd23cb145d3ab842d4e",
+      "edge_type": "leads_to",
+      "from_change_id": "3bb7a287-ce6f-480a-84f2-d08175cedbf6",
+      "rationale": "result",
+      "to_change_id": "c2fcc0cf-ee95-4a96-8217-d50900052f1f",
+      "weight": 1.0
+    },
+    "80c88e722b16800d7157": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:40.194680-07:00",
+      "edge_id": "80c88e722b16800d7157",
+      "edge_type": "leads_to",
+      "from_change_id": "c2fcc0cf-ee95-4a96-8217-d50900052f1f",
+      "rationale": "a runtime must be chosen",
+      "to_change_id": "604e4a81-0c28-4ac6-9488-c418ed7daff8",
+      "weight": 1.0
+    },
+    "8cb00d5eceb528786d59": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:37.776916-07:00",
+      "edge_id": "8cb00d5eceb528786d59",
+      "edge_type": "leads_to",
+      "from_change_id": "8ddc1cd9-59b0-454f-bf39-c0131c382656",
+      "rationale": "superseded by the rescore",
+      "to_change_id": "704e2ccf-e989-4712-96b5-39c4401dff9c",
+      "weight": 1.0
+    },
+    "96640d3dd0ee1682091e": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:04.635869-07:00",
+      "edge_id": "96640d3dd0ee1682091e",
+      "edge_type": "chosen",
+      "from_change_id": "37d5e565-6e09-4e5f-ba14-1c1f78580472",
+      "rationale": "cheaper than a library's setup for six tools",
+      "to_change_id": "5404ae0a-97c9-4f1c-adc8-9374d18b3392",
+      "weight": 1.0
+    },
+    "966955a424c68caec5a6": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:40.518104-07:00",
+      "edge_id": "966955a424c68caec5a6",
+      "edge_type": "leads_to",
+      "from_change_id": "5e4fd2ac-41c7-4e41-8658-7624794c1990",
+      "rationale": "findings fixed",
+      "to_change_id": "1c781944-f355-45c8-82c3-a282d913b45a",
+      "weight": 1.0
+    },
+    "9b1aa8cace24d15e6707": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:36.297101-07:00",
+      "edge_id": "9b1aa8cace24d15e6707",
+      "edge_type": "leads_to",
+      "from_change_id": "339b5fdd-e1e6-4f26-811b-3623392a8380",
+      "rationale": "implements the rescore",
+      "to_change_id": "18439532-2cfe-4808-977e-dc238fd7f1dd",
+      "weight": 1.0
+    },
+    "9db3b0208c9e709139bc": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:20.832970-07:00",
+      "edge_id": "9db3b0208c9e709139bc",
+      "edge_type": "leads_to",
+      "from_change_id": "7781d86e-3306-48b5-bb6c-f8ec53e11634",
+      "rationale": "candidate core architecture",
+      "to_change_id": "1c9484c7-c5ae-4fae-a0ac-06091f6a8bf7",
+      "weight": 1.0
+    },
+    "a2dbf6bff33db3e0ee89": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:32.287920-07:00",
+      "edge_id": "a2dbf6bff33db3e0ee89",
+      "edge_type": "leads_to",
+      "from_change_id": "74a6a722-908e-4a44-a4c0-24cd98926664",
+      "rationale": "forced a rescore",
+      "to_change_id": "ba49fc67-d1e8-4948-a4df-e7464173b1d6",
+      "weight": 1.0
+    },
+    "a33ab3b05439d4b8442a": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:39.625308-07:00",
+      "edge_id": "a33ab3b05439d4b8442a",
+      "edge_type": "leads_to",
+      "from_change_id": "c2fcc0cf-ee95-4a96-8217-d50900052f1f",
+      "rationale": "runtime-neutral contracts make a like-for-like spike possible",
+      "to_change_id": "9bac540d-1f3e-4845-a9a9-d558119f89e5",
+      "weight": 1.0
+    },
+    "a4af3ab83100ded3691d": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:07.901919-07:00",
+      "edge_id": "a4af3ab83100ded3691d",
+      "edge_type": "leads_to",
+      "from_change_id": "5404ae0a-97c9-4f1c-adc8-9374d18b3392",
+      "rationale": "MCP implemented by hand",
+      "to_change_id": "df6b451c-7c23-4ed4-a425-cead2b037466",
+      "weight": 1.0
+    },
+    "a534a172a00e2eeafec2": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:03.325664-07:00",
+      "edge_id": "a534a172a00e2eeafec2",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "Elixir variant needs an MCP server",
+      "to_change_id": "22d7ebd1-baa1-40ee-be8e-04bcda9530b9",
+      "weight": 1.0
+    },
+    "a5cecbb1bfe37189cf77": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:10.168143-07:00",
+      "edge_id": "a5cecbb1bfe37189cf77",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "Elixir variant needs a runnable artefact",
+      "to_change_id": "bcd00b34-214e-4717-b322-440ead6f2ecb",
+      "weight": 1.0
+    },
+    "aa87e54c3f16751e1433": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:42.244579-07:00",
+      "edge_id": "aa87e54c3f16751e1433",
+      "edge_type": "leads_to",
+      "from_change_id": "339b5fdd-e1e6-4f26-811b-3623392a8380",
+      "rationale": "publishes the rescored results",
+      "to_change_id": "b1e08cf2-f3e1-498d-b877-63e6a09ddb39",
+      "weight": 1.0
+    },
+    "abfd00e55f917d4bb1ec": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:53.389750-07:00",
+      "edge_id": "abfd00e55f917d4bb1ec",
+      "edge_type": "leads_to",
+      "from_change_id": "157869e6-1891-4c6e-9909-4d342eb25a3f",
+      "rationale": "store builds on the core",
+      "to_change_id": "6d7826cd-4670-45f7-be37-f8c5de3d806a",
+      "weight": 1.0
+    },
+    "acab59ee33dc748cc49f": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:21.846519-07:00",
+      "edge_id": "acab59ee33dc748cc49f",
+      "edge_type": "rejected",
+      "from_change_id": "7bfdb97c-3723-4ebe-b478-7c5da0a059e0",
+      "rationale": "blocks command-only harnesses; needs auth and hosting",
+      "to_change_id": "307c49fb-4c43-45a6-9319-62093907474b",
+      "weight": 1.0
+    },
+    "ade4a5e5b2150ea2e731": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:53.387756-07:00",
+      "edge_id": "ade4a5e5b2150ea2e731",
+      "edge_type": "leads_to",
+      "from_change_id": "0e44c1ab-9ec4-4f43-bf1b-8c7d0311dae4",
+      "rationale": "options for the conflict",
+      "to_change_id": "0b7fa2c3-2572-4216-8feb-c2847e5b3574",
+      "weight": 1.0
+    },
+    "b3ccf6671afa8eb50d3c": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:53.797534-07:00",
+      "edge_id": "b3ccf6671afa8eb50d3c",
+      "edge_type": "leads_to",
+      "from_change_id": "6d7826cd-4670-45f7-be37-f8c5de3d806a",
+      "rationale": "shells build on the store",
+      "to_change_id": "527376cb-a461-4dd2-aaa3-3a27fddffa1b",
+      "weight": 1.0
+    },
+    "bb8ca1f1d09cb33a2a2b": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:20.828521-07:00",
+      "edge_id": "bb8ca1f1d09cb33a2a2b",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "Elixir variant of the spike",
+      "to_change_id": "2b60d8f7-9af5-4ebf-8237-b7b2138767a2",
+      "weight": 1.0
+    },
+    "bc1ae3b5a23dcb970b7f": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:19.588523-07:00",
+      "edge_id": "bc1ae3b5a23dcb970b7f",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "Elixir variant of the spike",
+      "to_change_id": "e585340d-eeb9-4619-a6a1-574dea140268",
+      "weight": 1.0
+    },
+    "c034a553e5a2d61d8135": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:55.581984-07:00",
+      "edge_id": "c034a553e5a2d61d8135",
+      "edge_type": "leads_to",
+      "from_change_id": "ebba04e5-5d75-4e67-bae1-c4baccca8bae",
+      "rationale": "trial result",
+      "to_change_id": "d6373bdf-ab4c-4bfe-9fbd-4ddd6d7a64bd",
+      "weight": 1.0
+    },
+    "c1d94ee054f5034ec885": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:25.144242-07:00",
+      "edge_id": "c1d94ee054f5034ec885",
+      "edge_type": "leads_to",
+      "from_change_id": "f05434ee-2997-4dff-9282-b60957d2c608",
+      "rationale": "20/20 with Oban only for ticks",
+      "to_change_id": "d44da93a-c45e-4f3a-83c3-4678f3337a3a",
+      "weight": 1.0
+    },
+    "c298faa6f3681d51b7e0": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:29.375770-07:00",
+      "edge_id": "c298faa6f3681d51b7e0",
+      "edge_type": "leads_to",
+      "from_change_id": "7781d86e-3306-48b5-bb6c-f8ec53e11634",
+      "rationale": "the repo is public",
+      "to_change_id": "af76d662-38d7-4dd0-9ff9-b8fa87978cc3",
+      "weight": 1.0
+    },
+    "c37b5399d27083594ced": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:05.458325-07:00",
+      "edge_id": "c37b5399d27083594ced",
+      "edge_type": "rejected",
+      "from_change_id": "22d7ebd1-baa1-40ee-be8e-04bcda9530b9",
+      "rationale": "setup and lifecycle surface; pre-1.0",
+      "to_change_id": "5404ae0a-97c9-4f1c-adc8-9374d18b3392",
+      "weight": 1.0
+    },
+    "c40b25b534e2c5853b12": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:14.802940-07:00",
+      "edge_id": "c40b25b534e2c5853b12",
+      "edge_type": "leads_to",
+      "from_change_id": "c6744170-36ad-4224-a6b4-1b1ecf998f90",
+      "rationale": "implements the packaging choice",
+      "to_change_id": "e585340d-eeb9-4619-a6a1-574dea140268",
+      "weight": 1.0
+    },
+    "c75241ab94e1ffb8cdda": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:25.586413-07:00",
+      "edge_id": "c75241ab94e1ffb8cdda",
+      "edge_type": "leads_to",
+      "from_change_id": "c9bf9df1-f287-4835-95ee-37d104bd4434",
+      "rationale": "Effect's reading fails open",
+      "to_change_id": "1e0a2add-983e-449b-9cf6-be7d35f638b7",
+      "weight": 1.0
+    },
+    "c77d1bace7a340b8718a": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:52.330622-07:00",
+      "edge_id": "c77d1bace7a340b8718a",
+      "edge_type": "leads_to",
+      "from_change_id": "d93962fe-254b-451f-a7d8-c4b17d629710",
+      "rationale": "the gate meets a required trailer",
+      "to_change_id": "0e44c1ab-9ec4-4f43-bf1b-8c7d0311dae4",
+      "weight": 1.0
+    },
+    "cee7d61bfc56754157d8": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:25.785897-07:00",
+      "edge_id": "cee7d61bfc56754157d8",
+      "edge_type": "leads_to",
+      "from_change_id": "f05434ee-2997-4dff-9282-b60957d2c608",
+      "rationale": "Elixir's reading fails closed",
+      "to_change_id": "1e0a2add-983e-449b-9cf6-be7d35f638b7",
+      "weight": 1.0
+    },
+    "cf7f3f9e055a5ad26b9a": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:50.947795-07:00",
+      "edge_id": "cf7f3f9e055a5ad26b9a",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "Effect variant of the spike",
+      "to_change_id": "527376cb-a461-4dd2-aaa3-3a27fddffa1b",
+      "weight": 1.0
+    },
+    "d0783a25da8b100322bf": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:33.684468-07:00",
+      "edge_id": "d0783a25da8b100322bf",
+      "edge_type": "leads_to",
+      "from_change_id": "ba49fc67-d1e8-4948-a4df-e7464173b1d6",
+      "rationale": "the fix the review called for",
+      "to_change_id": "a4397c0a-a6a2-4f16-9bec-aad0e9dfc98d",
+      "weight": 1.0
+    },
+    "d19493f244773ab23cc6": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:23.913234-07:00",
+      "edge_id": "d19493f244773ab23cc6",
+      "edge_type": "leads_to",
+      "from_change_id": "d6373bdf-ab4c-4bfe-9fbd-4ddd6d7a64bd",
+      "rationale": "the workflow engine was not needed",
+      "to_change_id": "d44da93a-c45e-4f3a-83c3-4678f3337a3a",
+      "weight": 1.0
+    },
+    "d64fe2ccc1c12161aeff": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:31.431569-07:00",
+      "edge_id": "d64fe2ccc1c12161aeff",
+      "edge_type": "leads_to",
+      "from_change_id": "8ddc1cd9-59b0-454f-bf39-c0131c382656",
+      "rationale": "review of the first scoring",
+      "to_change_id": "74a6a722-908e-4a44-a4c0-24cd98926664",
+      "weight": 1.0
+    },
+    "d6ee2c81e44bd16280af": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:31.101757-07:00",
+      "edge_id": "d6ee2c81e44bd16280af",
+      "edge_type": "leads_to",
+      "from_change_id": "8bf882ce-a393-45a9-9210-d063b28c1adc",
+      "rationale": "result",
+      "to_change_id": "8ddc1cd9-59b0-454f-bf39-c0131c382656",
+      "weight": 1.0
+    },
+    "db91c1097321ba3de33e": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:26.211518-07:00",
+      "edge_id": "db91c1097321ba3de33e",
+      "edge_type": "leads_to",
+      "from_change_id": "307c49fb-4c43-45a6-9319-62093907474b",
+      "rationale": "contracts encode ADR-0002",
+      "to_change_id": "3bb7a287-ce6f-480a-84f2-d08175cedbf6",
+      "weight": 1.0
+    },
+    "dd849dd53181a6ded46f": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:19.533206-07:00",
+      "edge_id": "dd849dd53181a6ded46f",
+      "edge_type": "leads_to",
+      "from_change_id": "7781d86e-3306-48b5-bb6c-f8ec53e11634",
+      "rationale": "candidate core architecture",
+      "to_change_id": "3f2cb931-bf30-4dbf-9306-b55f53658cd5",
+      "weight": 1.0
+    },
+    "df7dbb0eb1ccc0472560": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:42.270704-07:00",
+      "edge_id": "df7dbb0eb1ccc0472560",
+      "edge_type": "rejected",
+      "from_change_id": "604e4a81-0c28-4ac6-9488-c418ed7daff8",
+      "rationale": "no stable release",
+      "to_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "weight": 1.0
+    },
+    "dfb4dd1e60551657e628": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:28.889763-07:00",
+      "edge_id": "dfb4dd1e60551657e628",
+      "edge_type": "leads_to",
+      "from_change_id": "f05434ee-2997-4dff-9282-b60957d2c608",
+      "rationale": "evidence for the scorecard",
+      "to_change_id": "8bf882ce-a393-45a9-9210-d063b28c1adc",
+      "weight": 1.0
+    },
+    "e6533023a90aafc2ee3d": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:18.221813-07:00",
+      "edge_id": "e6533023a90aafc2ee3d",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "Elixir variant of the spike",
+      "to_change_id": "df6b451c-7c23-4ed4-a425-cead2b037466",
+      "weight": 1.0
+    },
+    "e6c3bac8cb415d1196c8": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:47.494682-07:00",
+      "edge_id": "e6c3bac8cb415d1196c8",
+      "edge_type": "leads_to",
+      "from_change_id": "b1e08cf2-f3e1-498d-b877-63e6a09ddb39",
+      "rationale": "result",
+      "to_change_id": "f4c8803e-2f41-480b-8614-3ac985976f5a",
+      "weight": 1.0
+    },
+    "e7f97f23ab9ae8deb3e7": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:49.259903-07:00",
+      "edge_id": "e7f97f23ab9ae8deb3e7",
+      "edge_type": "leads_to",
+      "from_change_id": "f4c8803e-2f41-480b-8614-3ac985976f5a",
+      "rationale": "recommended",
+      "to_change_id": "5430e4f6-f7c0-4b93-adeb-d3852f20c9f1",
+      "weight": 1.0
+    },
+    "ebd5e90e27b924912b11": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:16.637128-07:00",
+      "edge_id": "ebd5e90e27b924912b11",
+      "edge_type": "leads_to",
+      "from_change_id": "983e79b6-14dd-40fc-9072-2daedbace799",
+      "rationale": "implements ADR-0001",
+      "to_change_id": "67cd5b62-612e-475c-91a5-a704ec5d09d1",
+      "weight": 1.0
+    },
+    "ee6f44c5c5fd5aaf24b7": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:27.387099-07:00",
+      "edge_id": "ee6f44c5c5fd5aaf24b7",
+      "edge_type": "leads_to",
+      "from_change_id": "f05434ee-2997-4dff-9282-b60957d2c608",
+      "rationale": "Elixir's readings",
+      "to_change_id": "92883db8-5f94-4b26-9d18-98aae6e9a29c",
+      "weight": 1.0
+    },
+    "ef0282a637bb295c493d": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:41.763399-07:00",
+      "edge_id": "ef0282a637bb295c493d",
+      "edge_type": "rejected",
+      "from_change_id": "85894c40-65df-4f44-8815-ad8d5af52554",
+      "rationale": "the owner asked for strong evidence",
+      "to_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "weight": 1.0
+    },
+    "f26c0ab3d78cb188dd2c": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:09.810870-07:00",
+      "edge_id": "f26c0ab3d78cb188dd2c",
+      "edge_type": "leads_to",
+      "from_change_id": "7781d86e-3306-48b5-bb6c-f8ec53e11634",
+      "rationale": "approach to recording decisions",
+      "to_change_id": "1d5b4f49-4744-463b-b97b-41900692e18a",
+      "weight": 1.0
+    },
+    "f379b7e4b0cbe2bb269f": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:37.416311-07:00",
+      "edge_id": "f379b7e4b0cbe2bb269f",
+      "edge_type": "leads_to",
+      "from_change_id": "18439532-2cfe-4808-977e-dc238fd7f1dd",
+      "rationale": "result",
+      "to_change_id": "704e2ccf-e989-4712-96b5-39c4401dff9c",
+      "weight": 1.0
+    },
+    "fb52d454ca28116bd0c8": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:24.381469-07:00",
+      "edge_id": "fb52d454ca28116bd0c8",
+      "edge_type": "leads_to",
+      "from_change_id": "c9bf9df1-f287-4835-95ee-37d104bd4434",
+      "rationale": "20/20 without a workflow engine",
+      "to_change_id": "d44da93a-c45e-4f3a-83c3-4678f3337a3a",
+      "weight": 1.0
+    },
+    "fd96b4d910d7e5db2691": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:53:12.943320-07:00",
+      "edge_id": "fd96b4d910d7e5db2691",
+      "edge_type": "rejected",
+      "from_change_id": "e2a72201-581d-4716-9bdf-e767c9e71673",
+      "rationale": "a node graph is a poor home for a reviewable architecture argument",
+      "to_change_id": "983e79b6-14dd-40fc-9072-2daedbace799",
+      "weight": 1.0
+    },
+    "fdd40fc4fc8d82e74f86": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:51.593614-07:00",
+      "edge_id": "fdd40fc4fc8d82e74f86",
+      "edge_type": "leads_to",
+      "from_change_id": "c51adc90-7820-4061-8102-619f49f9d527",
+      "rationale": "re-resolve bun.lock publicly",
+      "to_change_id": "5430e4f6-f7c0-4b93-adeb-d3852f20c9f1",
+      "weight": 1.0
+    },
+    "fde3c228f0f66676c2c1": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:40.298921-07:00",
+      "edge_id": "fde3c228f0f66676c2c1",
+      "edge_type": "leads_to",
+      "from_change_id": "339b5fdd-e1e6-4f26-811b-3623392a8380",
+      "rationale": "same scoring basis, corrected",
+      "to_change_id": "1c781944-f355-45c8-82c3-a282d913b45a",
+      "weight": 1.0
+    },
+    "ffb0bb5130b7d672bf3e": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T15:54:16.394567-07:00",
+      "edge_id": "ffb0bb5130b7d672bf3e",
+      "edge_type": "leads_to",
+      "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "rationale": "Elixir variant of the spike",
+      "to_change_id": "6b6d0d08-10d1-42be-b3f7-f2d0cb52160a",
+      "weight": 1.0
+    }
+  },
+  "nodes": {
+    "04ed7614-83b2-478d-9b69-7bc1de7f1671": {
+      "author": "Christopher Chalcraft",
+      "change_id": "04ed7614-83b2-478d-9b69-7bc1de7f1671",
+      "created_at": "2026-12-17T02:24:31-07:00",
+      "description": "Added in the rescore commit and sharpened in the re-review fix to say what the trailer carries; merged with PR #4.\n\nSources:\n- 283ae73: 'Record the accepted commit-trailer exception in the public-repo-hygiene behavior.'\n- 2a3269d: 'Name what the accepted trailer carries.'",
+      "metadata": {
+        "branch": "docs/spike-results",
+        "commit": "2a3269d5059a09ba7c2d61adaeefea40210aa73d980b722fd5a4f0cf2827fab0",
+        "files": [
+          ".agents/behaviors/public-repo-hygiene/BEHAVIOR.md"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Record the accepted trailer exception in the public-repo-hygiene behavior",
+      "updated_at": "2026-12-17T15:54:55.178275-07:00"
+    },
+    "0b7fa2c3-2572-4216-8feb-c2847e5b3574": {
+      "author": "Christopher Chalcraft",
+      "change_id": "0b7fa2c3-2572-4216-8feb-c2847e5b3574",
+      "created_at": "2026-12-17T02:18:53-07:00",
+      "description": "Accepted by the owner on 2026-12-16, before the first push, and written into the behavior so later agents do not treat it as a leak or extend it.\n\nSources:\n- public-repo-hygiene behavior: 'The owner accepted it on 2026-12-16, before the first push, and the leak scan skips those lines. Any other private context in a commit message is still a leak.'",
+      "metadata": {
+        "branch": "docs/spike-results"
+      },
+      "node_type": "option",
+      "status": "completed",
+      "title": "Accept the trailer as the one named exception; the leak scan skips those lines",
+      "updated_at": "2026-12-17T15:54:54.540322-07:00"
+    },
+    "0e44c1ab-9ec4-4f43-bf1b-8c7d0311dae4": {
+      "author": "Christopher Chalcraft",
+      "change_id": "0e44c1ab-9ec4-4f43-bf1b-8c7d0311dae4",
+      "created_at": "2026-12-17T02:18:53-07:00",
+      "description": "The owner's tooling requires a Co-authored-by trailer on agent commits. It names a tool and an email domain, but no work content, which conflicts with the rule that nothing private goes in a commit message.\n\nSources:\n- public-repo-hygiene behavior (283ae73): 'a Co-authored-by: trailer that the owner's tooling requires on agent commits.'",
+      "metadata": {
+        "branch": "docs/spike-results"
+      },
+      "node_type": "observation",
+      "status": "completed",
+      "title": "Agent commits must carry a tooling-required Co-authored-by trailer",
+      "updated_at": "2026-12-17T02:18:53-07:00"
+    },
+    "0f8d3562-0b73-4967-b2ba-bb00ee249817": {
+      "author": "Christopher Chalcraft",
+      "change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "ADR-0003 (Proposed). The owner likes the actor model (Elixir/OTP, Jido) and sees Effect TS as the pragmatic default for agent tooling. The hard parts are durability, timers, supervision and human gates, not UI. Facts checked on 2026-12-16: Oban runs on SQLite via its Lite engine; Jido 2.4.x is stable and v3 is beta; Effect 4 has shipped but effect/workflow and effect/cluster are unstable.\n\nSources:\n- ADR-0003: 'The hard parts of this system are durability, timers, supervision and human gates, not UI.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "decision",
+      "status": "completed",
+      "title": "How to choose the runtime that implements the contracts?",
+      "updated_at": "2026-12-17T15:53:44.834548-07:00"
+    },
+    "157869e6-1891-4c6e-9909-4d342eb25a3f": {
+      "author": "Christopher Chalcraft",
+      "change_id": "157869e6-1891-4c6e-9909-4d342eb25a3f",
+      "created_at": "2026-12-17T00:45:45-07:00",
+      "description": "Pins effect, @effect/sql-sqlite-bun and @effect/platform-bun at 4.2.1 plus ajv and yaml, then puts the pure transition, decide, hash chain, pack checks and fail-closed control rules in core.ts.\n\nSources:\n- 3c52de9: 'Pin effect, @effect/sql-sqlite-bun and @effect/platform-bun at 4.2.1, plus ajv (2020 build) and yaml.'\n- 61d8df9: 'core.ts holds the pure transition and decide functions, the hash chain, pack structure checks and the fail-closed control rules.'",
+      "metadata": {
+        "branch": "spike/effect",
+        "commit": "61d8df94e10402fc463037b27f8e699cf6bd0ff56e3f466d87286a5f451bf80c",
+        "files": [
+          "spikes/effect/package.json",
+          "spikes/effect/src/core.ts",
+          "spikes/effect/src/failure.ts"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Effect: pin Effect 4.2.1 deps and write the pure core",
+      "updated_at": "2026-12-17T15:53:49.063989-07:00"
+    },
+    "18439532-2cfe-4808-977e-dc238fd7f1dd": {
+      "author": "Christopher Chalcraft",
+      "change_id": "18439532-2cfe-4808-977e-dc238fd7f1dd",
+      "created_at": "2026-12-17T02:18:53-07:00",
+      "description": "Applies the new definitions to both variants and rewrites the ADR-0003 recommendation.\n\nSources:\n- 283ae73: 'Effect now leads 84 to 77, so ADR-0003 recommends Effect 4 on Bun, with the fail-open kill fix first.'",
+      "metadata": {
+        "branch": "docs/spike-results",
+        "commit": "283ae73fc993cc44abb89e35ef021a954e8a9789efa85b30906c168c08c00cdb",
+        "files": [
+          "docs/spikes/runtime-scorecard.md",
+          "docs/adr/0003-runtime-chosen-by-spike.md"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Rescore the spike on one basis",
+      "updated_at": "2026-12-17T15:54:36.926450-07:00"
+    },
+    "1c781944-f355-45c8-82c3-a282d913b45a": {
+      "author": "Christopher Chalcraft",
+      "change_id": "1c781944-f355-45c8-82c3-a282d913b45a",
+      "created_at": "2026-12-17T02:24:31-07:00",
+      "description": "Uses hyperfine's medians (824 and 149 ms), adds bands for criterion 8, measures time to green from launch to report for both (Effect 39 minutes, Elixir 68), restates the combined case on one basis and labels the thin client a projection.\n\nSources:\n- 2a3269d: 'restate the combined case on one basis (Elixir 84, Effect 83 at best), and label the thin client a projection.'",
+      "metadata": {
+        "branch": "docs/spike-results",
+        "commit": "2a3269d5059a09ba7c2d61adaeefea40210aa73d980b722fd5a4f0cf2827fab0",
+        "files": [
+          "docs/spikes/runtime-scorecard.md",
+          "docs/adr/0003-runtime-chosen-by-spike.md"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Fix the re-review findings in the scorecard and ADR-0003",
+      "updated_at": "2026-12-17T15:54:40.705992-07:00"
+    },
+    "1c9484c7-c5ae-4fae-a0ac-06091f6a8bf7": {
+      "author": "Christopher Chalcraft",
+      "change_id": "1c9484c7-c5ae-4fae-a0ac-06091f6a8bf7",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "Rejected in ADR-0002.\n\nSources:\n- ADR-0002: 'Simpler reads, but no history, no hash chain, and crash recovery becomes guesswork.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "option",
+      "status": "rejected",
+      "title": "Mutable status rows instead of events",
+      "updated_at": "2026-12-17T15:53:24.392933-07:00"
+    },
+    "1d5b4f49-4744-463b-b97b-41900692e18a": {
+      "author": "Christopher Chalcraft",
+      "change_id": "1d5b4f49-4744-463b-b97b-41900692e18a",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "Architecture decisions go in numbered ADRs in docs/adr/ with a fixed template and index; per-session reasoning goes in a deciduous graph that agents write through MCP. Agents may draft ADRs as Proposed; only the owner accepts.\n\nSources:\n- ADR-0001 (5f74b56): 'This repo is built mostly by agents across many sessions and harnesses. A session's reasoning is lost when its context ends, and agents re-open settled questions when nothing records them.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "option",
+      "status": "completed",
+      "title": "Record architecture in ADRs and session reasoning in deciduous",
+      "updated_at": "2026-12-17T15:53:14.304118-07:00"
+    },
+    "1e0a2add-983e-449b-9cf6-be7d35f638b7": {
+      "author": "Christopher Chalcraft",
+      "change_id": "1e0a2add-983e-449b-9cf6-be7d35f638b7",
+      "created_at": "2026-12-17T01:45:48-07:00",
+      "description": "Found by probing both binaries outside the suite with cos kill off --as stranger. Elixir exits 6; Effect exits 0, so any made-up human id can lift a kill. The contract defines a human id as an approver, so Elixir's fail-closed reading is correct: this is a suite gap and an Effect defect to fix before its code is kept.\n\nSources:\n- runtime-scorecard.md: 'Elixir refuses it (exit 6). Effect allows it (exit 0), so any made-up human id can lift a kill.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "observation",
+      "status": "completed",
+      "title": "Effect lets a human id in no pack's approvers lift a kill; Elixir refuses",
+      "updated_at": "2026-12-17T01:45:48-07:00"
+    },
+    "22d7ebd1-baa1-40ee-be8e-04bcda9530b9": {
+      "author": "Christopher Chalcraft",
+      "change_id": "22d7ebd1-baa1-40ee-be8e-04bcda9530b9",
+      "created_at": "2026-12-17T00:40:00-07:00",
+      "description": "Reviewed and not used; hermes_mcp is pre-1.0 (0.14.1).\n\nSources:\n- spikes/elixir/NOTES.md: 'Not used: hermes_mcp (0.14.1, pre-1.0) and anubis_mcp (2.2.0).'",
+      "metadata": {
+        "branch": "spike/elixir"
+      },
+      "node_type": "option",
+      "status": "rejected",
+      "title": "Use an Elixir MCP library (hermes_mcp, anubis_mcp)",
+      "updated_at": "2026-12-17T15:54:06.493372-07:00"
+    },
+    "260d7858-01c3-4228-8e95-acaf02858b67": {
+      "author": "Christopher Chalcraft",
+      "change_id": "260d7858-01c3-4228-8e95-acaf02858b67",
+      "created_at": "2026-12-17T00:23:00-07:00",
+      "description": "The one-day timebox per variant was dropped for the 2026-12-17 run, so both variants were driven to a full pass rather than scored part-built.\n\nSources:\n- ADR-0003 (73057f7): 'Run on 2026-12-17 without a timebox, at the owner's request: keep going until all 46 pass.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "observation",
+      "status": "completed",
+      "title": "The owner lifted the spike timebox: keep going until all 46 pass",
+      "updated_at": "2026-12-17T00:23:00-07:00"
+    },
+    "2b60d8f7-9af5-4ebf-8237-b7b2138767a2": {
+      "author": "Christopher Chalcraft",
+      "change_id": "2b60d8f7-9af5-4ebf-8237-b7b2138767a2",
+      "created_at": "2026-12-17T01:29:07-07:00",
+      "description": "NOTES.md records the dependency table with stability, design choices, measured cold start, a timeline, the ergonomics log (3 failures reached a run: closures in a module attribute, Logger on stdout breaking the JSON contract, a SQLite pool lock) and the contract readings taken.\n\nSources:\n- 3127ad0: 'the dependency table with stability, design choices, measured cold start, the approximate timeline, the agent-ergonomics log'",
+      "metadata": {
+        "branch": "spike/elixir",
+        "commit": "3127ad0e5faf834159435fd74b676d2a332d6411dadce661c2e32030fa38baeb",
+        "files": [
+          "spikes/elixir/NOTES.md"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Elixir: record spike notes, cold start and the agent-ergonomics log",
+      "updated_at": "2026-12-17T15:54:21.086127-07:00"
+    },
+    "307c49fb-4c43-45a6-9319-62093907474b": {
+      "author": "Christopher Chalcraft",
+      "change_id": "307c49fb-4c43-45a6-9319-62093907474b",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "ADR-0002 (Accepted by the owner, 2026-12-16). The requirements were durability and auditability, safety by default, being callable from any agent harness (some can only run one shell command, often without network), pluggable domains, and portability while the runtime is undecided.\n\nSources:\n- ADR-0002 Context: 'Callable from anywhere... A shell command is the one surface every harness supports.'\n- ADR-0002 Consequences: 'a surface never gains a capability the CLI lacks.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "decision",
+      "status": "completed",
+      "title": "What shape should the factory core take?",
+      "updated_at": "2026-12-17T15:53:24.677480-07:00"
+    },
+    "339b5fdd-e1e6-4f26-811b-3623392a8380": {
+      "author": "Christopher Chalcraft",
+      "change_id": "339b5fdd-e1e6-4f26-811b-3623392a8380",
+      "created_at": "2026-12-17T02:18:53-07:00",
+      "description": "One basis for both variants, with bands written down, plus a sensitivity section so the owner can see which assumptions would flip the result.\n\nSources:\n- runtime-scorecard.md: 'What would change the result'",
+      "metadata": {
+        "branch": "docs/spike-results"
+      },
+      "node_type": "decision",
+      "status": "completed",
+      "title": "How to score both variants on one basis?",
+      "updated_at": "2026-12-17T15:54:35.111889-07:00"
+    },
+    "37d5e565-6e09-4e5f-ba14-1c1f78580472": {
+      "author": "Christopher Chalcraft",
+      "change_id": "37d5e565-6e09-4e5f-ba14-1c1f78580472",
+      "created_at": "2026-12-17T00:40:00-07:00",
+      "description": "Six tools over JSON-RPC lines.\n\nSources:\n- spikes/elixir/NOTES.md: 'hand-rolling it cost less than a library's setup and lifecycle surface.'",
+      "metadata": {
+        "branch": "spike/elixir"
+      },
+      "node_type": "option",
+      "status": "completed",
+      "title": "Hand-roll MCP as JSON-RPC lines over stdio",
+      "updated_at": "2026-12-17T15:54:05.742671-07:00"
+    },
+    "3bb7a287-ce6f-480a-84f2-d08175cedbf6": {
+      "author": "Christopher Chalcraft",
+      "change_id": "3bb7a287-ce6f-480a-84f2-d08175cedbf6",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "The cos CLI contract (JSON output, fixed exit codes), the store DDL, JSON Schemas for packs and events, the hello reference pack and a bats suite that drives any binary given as COS_BIN. The suite tests behaviour through the CLI so it survives whichever runtime wins.\n\nSources:\n- 5f74b56: 'Add the cos CLI contract, the store DDL and JSON Schemas, the hello reference pack, and a 46-test black-box acceptance suite that stays red until a runtime lands (ADR-0003 spike).'",
+      "metadata": {
+        "branch": "main",
+        "commit": "5f74b5664e25f02ec895cd86b451c7d146a823c42b0c61d17071c8448cc271b7",
+        "files": [
+          "docs/cli-contract.md",
+          "schemas/store.sql",
+          "schemas/event.schema.json",
+          "schemas/domain-pack.schema.json",
+          "domains/hello/domain.yaml",
+          "tests/acceptance/helpers.bash"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Write runtime-neutral contracts and a 46-test black-box acceptance suite",
+      "updated_at": "2026-12-17T15:53:26.670115-07:00"
+    },
+    "3f2cb931-bf30-4dbf-9306-b55f53658cd5": {
+      "author": "Christopher Chalcraft",
+      "change_id": "3f2cb931-bf30-4dbf-9306-b55f53658cd5",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "Two pure functions (decide, transition) with state as the fold of events; one hash-chained SQLite events table plus a lease and a controls table in $COS_HOME; fail-closed kills and modes; human-only gates; packs as YAML data; the cos CLI as the universal surface with MCP and localhost REST over the same core; a local daemon; model calls behind a ModelProvider port.\n\nSources:\n- ADR-0002: 'A shell command is the one surface every harness supports.'\n- ADR-0002: 'A failure in the control path must never be read as permission, and an agent must never be able to approve its own work.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "option",
+      "status": "completed",
+      "title": "Functional core, append-only event log, CLI-first shells",
+      "updated_at": "2026-12-17T15:53:22.927540-07:00"
+    },
+    "5032c24e-679f-4c00-bc07-829c1333e5b0": {
+      "author": "Christopher Chalcraft",
+      "change_id": "5032c24e-679f-4c00-bc07-829c1333e5b0",
+      "created_at": "2026-12-17T02:26:10-07:00",
+      "description": "The alternative if the actor model and OTP supervision of many long-lived watchers matter more than the scored criteria. Requires measuring a thin client to close the cold-start gap and accepting 0.x SQLite, YAML and JSON-Schema libraries. Fewer agent errors reached a run (3 against 9) and it read the contract fail-closed.\n\nSources:\n- ADR-0003: 'Choose Elixir/OTP instead if the actor model and OTP supervision of many long-lived watchers matter more than the scored criteria.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "option",
+      "status": "pending",
+      "title": "Adopt Elixir/OTP and build the thin-client CLI first",
+      "updated_at": "2026-12-17T02:26:10-07:00"
+    },
+    "527376cb-a461-4dd2-aaa3-3a27fddffa1b": {
+      "author": "Christopher Chalcraft",
+      "change_id": "527376cb-a461-4dd2-aaa3-3a27fddffa1b",
+      "created_at": "2026-12-17T00:51:25-07:00",
+      "description": "ops.ts holds operations every shell shares; the tick checks controls before taking the lease and renews it on a heartbeat. The daemon serves HttpApi on 127.0.0.1 and sleeps to each cron fire time; MCP registers six tools with Effect's McpServer, none of which can answer a gate.\n\nSources:\n- 861450c: 'tick.ts checks controls before taking the lease, renews the lease on a heartbeat, and drives each item with decide, recording abandoned attempts.'\n- 55f611a: 'Its handlers call the same operations as the CLI.'\n- f4ee8d2: 'Stdin closing ends the server by interruption, which main.ts treats as a clean stop rather than a failure.'",
+      "metadata": {
+        "branch": "spike/effect",
+        "commit": "f4ee8d2573b62963bcb5b07896600f36cd26f77047922576f78c201f14c6551e",
+        "files": [
+          "spikes/effect/src/ops.ts",
+          "spikes/effect/src/tick.ts",
+          "spikes/effect/src/daemon.ts",
+          "spikes/effect/src/mcp.ts"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Effect: CLI, tick, daemon REST/cron and MCP over shared operations",
+      "updated_at": "2026-12-17T15:53:51.344490-07:00"
+    },
+    "5404ae0a-97c9-4f1c-adc8-9374d18b3392": {
+      "author": "Christopher Chalcraft",
+      "change_id": "5404ae0a-97c9-4f1c-adc8-9374d18b3392",
+      "created_at": "2026-12-17T00:40:00-07:00",
+      "description": "The MCP surface is small (six contract tools), so the agent hand-rolled it in 152 lines rather than take on a library's setup and lifecycle. This later cost Elixir points on the MCP and REST effort criterion (223 lines against Effect's 159).\n\nSources:\n- runtime-scorecard.md: 'hand-rolled MCP mcp.ex 152, chosen over the Elixir MCP libraries'",
+      "metadata": {
+        "branch": "spike/elixir"
+      },
+      "node_type": "decision",
+      "status": "completed",
+      "title": "How should the Elixir variant serve MCP?",
+      "updated_at": "2026-12-17T15:54:06.702006-07:00"
+    },
+    "5430e4f6-f7c0-4b93-adeb-d3852f20c9f1": {
+      "author": "Christopher Chalcraft",
+      "change_id": "5430e4f6-f7c0-4b93-adeb-d3852f20c9f1",
+      "created_at": "2026-12-17T02:26:10-07:00",
+      "description": "The spike's recommendation. Wins on cold start (149 ms against 824 ms), fewer unstable or pre-1.0 packages (3 against 9), code size and single-binary packaging. Costs: its 3 unstable packages carry the HTTP server, the MCP server and the SQLite driver; it fails open on kill-lifting until fixed; Effect 4 is newer than most model training data.\n\nSources:\n- ADR-0003: 'Effect's instability is concentrated: its 3 unstable packages carry the HTTP server, the MCP server and the SQLite driver.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "option",
+      "status": "pending",
+      "title": "Adopt Effect 4 on Bun, durability in the event log",
+      "updated_at": "2026-12-17T02:26:10-07:00"
+    },
+    "5e4fd2ac-41c7-4e41-8658-7624794c1990": {
+      "author": "Christopher Chalcraft",
+      "change_id": "5e4fd2ac-41c7-4e41-8658-7624794c1990",
+      "created_at": "2026-12-17T02:24:31-07:00",
+      "description": "A second review found package and stale-API counts off, medians not taken from hyperfine's own summary, criterion 8 without bands, time to green measured to different endpoints, an asymmetric combined example, and a projected thin-client score presented as a result.\n\nSources:\n- 2a3269d: 'the re-review of the rescored spike found counts and medians that did not match their sources, a criterion without bands, a time-to-green on two endpoints, an asymmetric combined example, and a projected thin-client score presented as a result.'",
+      "metadata": {
+        "branch": "docs/spike-results"
+      },
+      "node_type": "observation",
+      "status": "completed",
+      "title": "Re-review: some counts and medians did not match their sources",
+      "updated_at": "2026-12-17T02:24:31-07:00"
+    },
+    "604e4a81-0c28-4ac6-9488-c418ed7daff8": {
+      "author": "Christopher Chalcraft",
+      "change_id": "604e4a81-0c28-4ac6-9488-c418ed7daff8",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "Ruled out as a foundation in ADR-0003's context.\n\nSources:\n- ADR-0003: 'Newer languages (Ship, Blood) are interesting for their effect systems and content-addressed code, but neither has a stable release, so they are out of scope as a foundation.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "option",
+      "status": "rejected",
+      "title": "A newer effect-system language (Ship, Blood)",
+      "updated_at": "2026-12-17T15:53:44.451607-07:00"
+    },
+    "67cd5b62-612e-475c-91a5-a704ec5d09d1": {
+      "author": "Christopher Chalcraft",
+      "change_id": "67cd5b62-612e-475c-91a5-a704ec5d09d1",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "The foundation commit adds the ADR process (template, index, adr-new script) and installs deciduous with its Claude Code commands and hooks.\n\nSources:\n- 5f74b56: 'Add AGENTS.md, CONTEXT.md, REVIEW.md, five agent behaviors, ADRs 0001 to 0003 and deciduous.'",
+      "metadata": {
+        "branch": "main",
+        "commit": "5f74b5664e25f02ec895cd86b451c7d146a823c42b0c61d17071c8448cc271b7",
+        "files": [
+          "docs/adr/0001-record-architecture-decisions.md",
+          "docs/adr/README.md",
+          "docs/adr/0000-template.md",
+          ".deciduous/config.toml"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Add ADR-0001, the ADR template and index, and deciduous",
+      "updated_at": "2026-12-17T15:53:16.811521-07:00"
+    },
+    "6b6d0d08-10d1-42be-b3f7-f2d0cb52160a": {
+      "author": "Christopher Chalcraft",
+      "change_id": "6b6d0d08-10d1-42be-b3f7-f2d0cb52160a",
+      "created_at": "2026-12-17T01:28:56-07:00",
+      "description": "Pins Ecto SQLite, Oban, Jido 2.4, Bandit, Plug, YAML and JSON Schema, then writes lib/cos/core: event hash, pack validation (reachability, acyclic flow, gate shapes), fail-closed controls with the strictest-mode rule and agent floor, the item fold and decide/3.\n\nSources:\n- a933b0b: 'so ADR-0003 compares the two runtimes on locked versions.'\n- b00ba4d: 'fail-closed controls with the strictest-mode rule and the agent floor, the item fold as transition/2, and decide/3 for the next action.'",
+      "metadata": {
+        "branch": "spike/elixir",
+        "commit": "b00ba4dc024f1ae5aa88da5693c65f3a607d1ad5d3b4a31240734264106b3380",
+        "files": [
+          "spikes/elixir/mix.exs",
+          "spikes/elixir/lib/cos/core/pack.ex",
+          "spikes/elixir/lib/cos/core/controls.ex",
+          "spikes/elixir/lib/cos/core/decide.ex"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Elixir: scaffold the Mix project and the pure core",
+      "updated_at": "2026-12-17T15:54:17.019180-07:00"
+    },
+    "6d7826cd-4670-45f7-be37-f8c5de3d806a": {
+      "author": "Christopher Chalcraft",
+      "change_id": "6d7826cd-4670-45f7-be37-f8c5de3d806a",
+      "created_at": "2026-12-17T00:45:47-07:00",
+      "description": "Applies schemas/store.sql unchanged (split on semicolons because the driver runs one statement at a time); each append is one immediate transaction reading the stream head. Packs pass the repo's JSON Schema through ajv rather than Effect Schema, because the contract makes that file authoritative.\n\nSources:\n- fc2ea1c: 'store.ts applies the repo's DDL unchanged (split on semicolons, since the driver runs one statement at a time)'",
+      "metadata": {
+        "branch": "spike/effect",
+        "commit": "fc2ea1c40baf02aa52ebf56c45e260e00b4bfa20f12484aab6108605f6986908",
+        "files": [
+          "spikes/effect/src/store.ts",
+          "spikes/effect/src/packs.ts",
+          "spikes/effect/src/model.ts"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Effect: event store on Effect SQL over bun:sqlite, DDL unchanged",
+      "updated_at": "2026-12-17T15:53:50.286455-07:00"
+    },
+    "704e2ccf-e989-4712-96b5-39c4401dff9c": {
+      "author": "Christopher Chalcraft",
+      "change_id": "704e2ccf-e989-4712-96b5-39c4401dff9c",
+      "created_at": "2026-12-17T02:18:53-07:00",
+      "description": "Counted as packages, Elixir has 9 of 34 at 0.x and Effect 3 of 17 hosting unstable modules; agent errors that reached a run were Elixir 3, Effect 9. Effect leads under every single scoring variation listed. The first recommendation (Elixir) is superseded.\n\nSources:\n- 283ae73: 'Effect now leads 84 to 77'\n- ADR-0003: 'Effect leads under every single variation of the scoring the scorecard lists.'",
+      "metadata": {
+        "branch": "docs/spike-results"
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "On one basis Effect leads 84 to 77; the recommendation flips to Effect 4 on Bun",
+      "updated_at": "2026-12-17T02:18:53-07:00"
+    },
+    "74a6a722-908e-4a44-a4c0-24cd98926664": {
+      "author": "Christopher Chalcraft",
+      "change_id": "74a6a722-908e-4a44-a4c0-24cd98926664",
+      "created_at": "2026-12-17T02:18:53-07:00",
+      "description": "An independent review found that dependency stability and agent corrections were counted differently for the two variants (for example modules for one, packages for the other), and that some measurements were unsupported or unstated. With the bases unfixed, the 84 to 81 lead was not trustworthy.\n\nSources:\n- 283ae73: 'review of the spike results found that dependency stability and agent corrections were counted on different bases for the two variants, and that the recommendation's 3-point margin rested on that inconsistency.'",
+      "metadata": {
+        "branch": "docs/spike-results"
+      },
+      "node_type": "observation",
+      "status": "completed",
+      "title": "Review: two criteria were counted on different bases, and the 3-point margin rested on that",
+      "updated_at": "2026-12-17T02:18:53-07:00"
+    },
+    "76c7c9d5-90af-411d-a4a5-b7114839dbd1": {
+      "author": "Christopher Chalcraft",
+      "change_id": "76c7c9d5-90af-411d-a4a5-b7114839dbd1",
+      "created_at": "2026-12-17T00:57:39-07:00",
+      "description": "NOTES.md records build steps, dependency stability from each package's own @stability tags, per-surface timings, 15 ergonomics events with causes, and twelve contract readings taken where the contract is silent.\n\nSources:\n- 5737a72: 'results (46 of 46 acceptance, 20 of 20 kill -9 runs), stability of each dependency, the timings, 15 ergonomics events with causes'",
+      "metadata": {
+        "branch": "spike/effect",
+        "commit": "5737a72fc5613e7df8dada027caa436abc2cc0cfce06b2efcbfa5904f6a17603",
+        "files": [
+          "spikes/effect/NOTES.md"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Effect: record build notes, timings and the agent-ergonomics log",
+      "updated_at": "2026-12-17T15:53:52.639756-07:00"
+    },
+    "7781d86e-3306-48b5-bb6c-f8ec53e11634": {
+      "author": "Christopher Chalcraft",
+      "change_id": "7781d86e-3306-48b5-bb6c-f8ec53e11634",
+      "created_at": "2026-12-16T18:29:24-07:00",
+      "description": "Chief of Staff moves work items through declared stations and human gates, with domain packs (house, hobbies, projects; private packs from other repos) loaded as data. This root goal anchors the history reconstructed from the repo: the foundation and contracts, the runtime spike, and how the spike was scored.\n\nSources:\n- 5f74b56: 'The factory needs a reproducible dev environment, a public-repo leak gate, agent rules, decision records and runtime-neutral contracts before a runtime can be chosen.'\n- AGENTS.md: 'A personal admin-task factory: a generic core moves work items through declared stations and human gates, with pluggable domain packs'",
+      "metadata": {
+        "confidence": 90
+      },
+      "node_type": "goal",
+      "status": "active",
+      "title": "Build a personal admin-task factory with a generic core and pluggable domain packs",
+      "updated_at": "2026-12-17T15:55:15.988049-07:00"
+    },
+    "7b03e88b-f91c-4ab4-90d4-3cdac7350e78": {
+      "author": "Christopher Chalcraft",
+      "change_id": "7b03e88b-f91c-4ab4-90d4-3cdac7350e78",
+      "created_at": "2026-12-17T01:29:04-07:00",
+      "description": "The acceptance suite reaches the core only through the CLI, so cycles, unreachable stations, caps and the agent mode floor were checked indirectly at best. Twelve ExUnit tests cover them; only Elixir's core ended up with unit tests.\n\nSources:\n- e6720fe: 'The acceptance suite exercises the core only through the CLI, so cycles, unreachable stations, shows ordering, the caps and the agent mode floor are checked indirectly at best.'",
+      "metadata": {
+        "branch": "spike/elixir",
+        "commit": "e6720fea1b42638e3a5cc464b46f4804649b5ccb3ed1add7ad517cc4f2850d91",
+        "files": [
+          "spikes/elixir/test/cos/core_test.exs"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Elixir: unit-test the pure core with ExUnit",
+      "updated_at": "2026-12-17T15:54:20.680605-07:00"
+    },
+    "7bfdb97c-3723-4ebe-b478-7c5da0a059e0": {
+      "author": "Christopher Chalcraft",
+      "change_id": "7bfdb97c-3723-4ebe-b478-7c5da0a059e0",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "Rejected in ADR-0002.\n\nSources:\n- ADR-0002: 'Blocks harnesses that can only run a command, and needs auth and hosting from day one.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "option",
+      "status": "rejected",
+      "title": "Server-first: a REST service as the only surface",
+      "updated_at": "2026-12-17T15:53:23.660344-07:00"
+    },
+    "84d4f881-a40e-4e94-a66a-cc0787bb99b3": {
+      "author": "Christopher Chalcraft",
+      "change_id": "84d4f881-a40e-4e94-a66a-cc0787bb99b3",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "Rejected in ADR-0002 because it would fix the runtime before ADR-0003 decides it.\n\nSources:\n- ADR-0002: 'Ties the data model to one runtime before ADR-0003 is decided; the event log keeps that choice open.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "option",
+      "status": "rejected",
+      "title": "A workflow engine as the source of truth",
+      "updated_at": "2026-12-17T15:53:24.219938-07:00"
+    },
+    "85894c40-65df-4f44-8815-ad8d5af52554": {
+      "author": "Christopher Chalcraft",
+      "change_id": "85894c40-65df-4f44-8815-ad8d5af52554",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "Rejected in ADR-0003.\n\nSources:\n- ADR-0003: 'Faster, but the owner asked for strong evidence.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "option",
+      "status": "rejected",
+      "title": "Decide the runtime without a spike",
+      "updated_at": "2026-12-17T15:53:42.853444-07:00"
+    },
+    "8bf882ce-a393-45a9-9210-d063b28c1adc": {
+      "author": "Christopher Chalcraft",
+      "change_id": "8bf882ce-a393-45a9-9210-d063b28c1adc",
+      "created_at": "2026-12-17T01:45:48-07:00",
+      "description": "First pass at the nine weighted criteria. Dependency stability counted 'beta, unstable or pre-1.0 modules'; agent ergonomics counted 'changes that needed a correction'; criterion 9 (fit for later work) was scored on judgment, 5 for Elixir.\n\nSources:\n- bdac9a7: 'record the measured results for the Elixir/OTP and Effect TS variants ... and a recommendation in ADR-0003. The ADR stays Proposed for the owner to accept.'",
+      "metadata": {
+        "branch": "docs/spike-results",
+        "commit": "bdac9a773344c91427ec442e23de96ec82592a285487fdde11d76b32d657f9ef",
+        "files": [
+          "docs/spikes/runtime-scorecard.md",
+          "docs/adr/0003-runtime-chosen-by-spike.md"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Score the spike and recommend Elixir/OTP",
+      "updated_at": "2026-12-17T15:54:30.358471-07:00"
+    },
+    "8d42ee10-03b0-4cf2-8674-d56cbb624fdd": {
+      "author": "Christopher Chalcraft",
+      "change_id": "8d42ee10-03b0-4cf2-8674-d56cbb624fdd",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "Rejected in ADR-0001.\n\nSources:\n- ADR-0001: 'Commits explain a change, not the road not taken.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "option",
+      "status": "rejected",
+      "title": "Rely on commit messages alone",
+      "updated_at": "2026-12-17T15:53:14.651816-07:00"
+    },
+    "8ddc1cd9-59b0-454f-bf39-c0131c382656": {
+      "author": "Christopher Chalcraft",
+      "change_id": "8ddc1cd9-59b0-454f-bf39-c0131c382656",
+      "created_at": "2026-12-17T01:45:48-07:00",
+      "description": "Elixir scored 4 on dependency stability against Effect's 2 and 5 on fit for later work. The recommendation was Elixir/OTP, first making cos a thin client of the daemon to close the cold-start gap, and removing Bun and Node from devenv.nix.\n\nSources:\n- bdac9a7 ADR-0003: 'Weighted score: Elixir 84, Effect 81.'\n- bdac9a7 ADR-0003: 'Make cos a thin client of the running daemon ... so the CLI does not boot the BEAM on every call.'",
+      "metadata": {
+        "branch": "docs/spike-results"
+      },
+      "node_type": "outcome",
+      "status": "superseded",
+      "title": "First scoring: Elixir 84, Effect 81; recommend Elixir with a thin-client CLI",
+      "updated_at": "2026-12-17T15:54:38.479465-07:00"
+    },
+    "906b3b01-e04a-4262-b31d-aa4721677829": {
+      "author": "Christopher Chalcraft",
+      "change_id": "906b3b01-e04a-4262-b31d-aa4721677829",
+      "created_at": "2026-12-17T02:18:53-07:00",
+      "description": "The owner accepted a single, named exception rather than loosening the rule; everything else in a commit message is still checked.\n\nSources:\n- 2a3269d: 'Name what the accepted trailer carries.'",
+      "metadata": {
+        "branch": "docs/spike-results"
+      },
+      "node_type": "decision",
+      "status": "completed",
+      "title": "How should the leak rules treat the required commit trailer?",
+      "updated_at": "2026-12-17T15:54:54.694395-07:00"
+    },
+    "92883db8-5f94-4b26-9d18-98aae6e9a29c": {
+      "author": "Christopher Chalcraft",
+      "change_id": "92883db8-5f94-4b26-9d18-98aae6e9a29c",
+      "created_at": "2026-12-17T01:45:48-07:00",
+      "description": "Examples: the actor for an MCP intake (Elixir human:cli, Effect agent:mcp), the actor on item.done after approval, when shadow mode suppresses tick.completed, whether status, events and gate load packs, REST error codes, and how fast COS_TICK_INTERVAL_MS grows the ticks stream. The suite was not changed during the spike; both recommendations ask to tighten the contract.\n\nSources:\n- runtime-scorecard.md: 'Contract issues both agents raised, with the reading each chose'\n- issue #1: 'Ambiguities are reported, then fixed on main for both variants or neither.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "observation",
+      "status": "completed",
+      "title": "The variants read the contract differently where it is silent",
+      "updated_at": "2026-12-17T01:45:48-07:00"
+    },
+    "983e79b6-14dd-40fc-9072-2daedbace799": {
+      "author": "Christopher Chalcraft",
+      "change_id": "983e79b6-14dd-40fc-9072-2daedbace799",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "ADR-0001 (Accepted by the owner, 2026-12-16) picks ADRs for architecture plus deciduous for session reasoning, so settled questions have a citable answer and a later port knows why each choice was made.\n\nSources:\n- ADR-0001: 'Settled questions have a citable answer (ADR-0002).'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "decision",
+      "status": "completed",
+      "title": "How should decisions survive across agent sessions?",
+      "updated_at": "2026-12-17T15:53:15.686162-07:00"
+    },
+    "9bac540d-1f3e-4845-a9a9-d558119f89e5": {
+      "author": "Christopher Chalcraft",
+      "change_id": "9bac540d-1f3e-4845-a9a9-d558119f89e5",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "Elixir/OTP (Ecto + SQLite, Oban Lite + Cron, Bandit + Plug, an MCP server, Jido 2.4.x for the agent step) and Effect 4 on Bun (Effect SQL, Schedule ticks plus an effect/workflow trial, HttpApi, Effect MCP, Schema), both against the same contracts and suite, scored in docs/spikes/runtime-scorecard.md. About a day each; spike code is throwaway.\n\nSources:\n- ADR-0003: 'Both candidates can implement ADR-0002; they differ in how much of it the platform gives for free and in how stable those parts are.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "option",
+      "status": "completed",
+      "title": "Build the same thin slice twice and score both (two-variant spike)",
+      "updated_at": "2026-12-17T15:53:42.590472-07:00"
+    },
+    "a4397c0a-a6a2-4f16-9bec-aad0e9dfc98d": {
+      "author": "Christopher Chalcraft",
+      "change_id": "a4397c0a-a6a2-4f16-9bec-aad0e9dfc98d",
+      "created_at": "2026-12-17T02:18:53-07:00",
+      "description": "Dependency stability becomes lockfile packages on the runtime path with no stability promise, banded; agent ergonomics becomes code errors that reached a run, banded; MCP and REST effort gets line bands; fit for later work is neutral (4 each) because no count exists. Adds five interleaved full acceptance runs per variant and lists what would change the result.\n\nSources:\n- 283ae73: 'define criteria 3, 4, 8 and 9 once and rescore both variants on them, add five interleaved full acceptance runs per variant, state the hyperfine deviation, and list what would change the result.'",
+      "metadata": {
+        "branch": "docs/spike-results"
+      },
+      "node_type": "option",
+      "status": "completed",
+      "title": "Define criteria 3, 4, 8 and 9 once, with bands, and rescore both variants",
+      "updated_at": "2026-12-17T15:54:34.852049-07:00"
+    },
+    "af76d662-38d7-4dd0-9ff9-b8fa87978cc3": {
+      "author": "Christopher Chalcraft",
+      "change_id": "af76d662-38d7-4dd0-9ff9-b8fa87978cc3",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "just check runs shellcheck, schema checks, bats and scripts/leak-scan.sh. Private words live in a gitignored, owner-only terms file. There is no hosted CI.\n\nSources:\n- 5f74b56: 'a just check gate (shellcheck, schema checks, bats, and a leak scan of files, paths and unpushed commit messages)'\n- public-repo-hygiene behavior: 'A failed or incomplete scan is a failure.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "option",
+      "status": "completed",
+      "title": "Gate every commit with a local leak scan of files, paths and unpushed messages",
+      "updated_at": "2026-12-17T15:53:31.291797-07:00"
+    },
+    "b1e08cf2-f3e1-498d-b877-63e6a09ddb39": {
+      "author": "Christopher Chalcraft",
+      "change_id": "b1e08cf2-f3e1-498d-b877-63e6a09ddb39",
+      "created_at": "2026-12-17T02:26:10-07:00",
+      "description": "Squash-merges the results and recommendation; the spike branches stay as draft PRs #2 and #3, never merged. Reviewed independently in two rounds.\n\nSources:\n- 73057f7: 'The ADR stays Proposed for the owner. ... Reviewed independently in two rounds. Refs #1.'",
+      "metadata": {
+        "branch": "main",
+        "commit": "73057f711c220222f4f48ae38e6b268a04c09db505e282d7811314df44822fbb",
+        "files": [
+          "docs/spikes/runtime-scorecard.md",
+          "docs/adr/0003-runtime-chosen-by-spike.md",
+          "CHANGELOG.md"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Merge the spike results to main (PR #4)",
+      "updated_at": "2026-12-17T15:54:44.253970-07:00"
+    },
+    "ba49fc67-d1e8-4948-a4df-e7464173b1d6": {
+      "author": "Christopher Chalcraft",
+      "change_id": "ba49fc67-d1e8-4948-a4df-e7464173b1d6",
+      "created_at": "2026-12-17T02:18:53-07:00",
+      "description": "The recommendation itself depended on how criteria were counted, so the criteria had to be defined before rescoring, not after.\n\nSources:\n- runtime-scorecard.md: 'The definitions for criteria 3, 4, 8 and 9, including their bands, were set on 2026-12-17, after the measurements and after an independent review found that the first scoring had counted the two variants on different bases.'",
+      "metadata": {
+        "branch": "docs/spike-results"
+      },
+      "node_type": "revisit",
+      "status": "completed",
+      "title": "Reconsidering the scoring basis for the runtime spike",
+      "updated_at": "2026-12-17T15:55:15.783887-07:00"
+    },
+    "bcd00b34-214e-4717-b322-440ead6f2ecb": {
+      "author": "Christopher Chalcraft",
+      "change_id": "bcd00b34-214e-4717-b322-440ead6f2ecb",
+      "created_at": "2026-12-17T01:00:00-07:00",
+      "description": "Ruled out: the SQLite driver is a NIF.\n\nSources:\n- acac6a5: 'the exqlite NIF cannot load from an escript archive.'",
+      "metadata": {
+        "branch": "spike/elixir"
+      },
+      "node_type": "option",
+      "status": "rejected",
+      "title": "Package the Elixir CLI as an escript",
+      "updated_at": "2026-12-17T15:54:13.655669-07:00"
+    },
+    "bf81ef61-a06c-465f-9397-bbaac3eeaa30": {
+      "author": "Christopher Chalcraft",
+      "change_id": "bf81ef61-a06c-465f-9397-bbaac3eeaa30",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "The repo is public, while its owner adopts the core privately elsewhere. The chosen control is a local gate plus a binding agent behavior; private packs load at runtime through COS_DOMAIN_PATHS and are never copied in.\n\nSources:\n- AGENTS.md: 'This repo is public. Nothing from the owner's job, employer, clients, colleagues or private life goes in a tracked file, commit message, PR or issue.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "decision",
+      "status": "completed",
+      "title": "How to keep a public repo free of private context?",
+      "updated_at": "2026-12-17T15:53:31.593835-07:00"
+    },
+    "c2fcc0cf-ee95-4a96-8217-d50900052f1f": {
+      "author": "Christopher Chalcraft",
+      "change_id": "c2fcc0cf-ee95-4a96-8217-d50900052f1f",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "With the contracts in place and no cos implementation on main, the remaining open question is which runtime implements them. ADR-0002 keeps that open on purpose: the event log, not a runtime feature, carries durability.\n\nSources:\n- AGENTS.md: 'The runtime is undecided... Until it is accepted, there is no cos implementation on main.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "Contracts fixed on main; the acceptance suite is red until a runtime lands",
+      "updated_at": "2026-12-16T23:01:12-07:00"
+    },
+    "c51adc90-7820-4061-8102-619f49f9d527": {
+      "author": "Christopher Chalcraft",
+      "change_id": "c51adc90-7820-4061-8102-619f49f9d527",
+      "created_at": "2026-12-17T00:45:43-07:00",
+      "description": "The build machine could not reach the public npm registry, so bun.lock recorded a mirror host, which the leak scan flagged. Its tarball hosts were rewritten to registry.npmjs.org with integrity hashes unchanged; nothing was re-resolved publicly, so the recommendation asks to re-resolve it before depending on it.\n\nSources:\n- 3c52de9: 'The lockfile was resolved through the build machine's proxy; its tarball hosts are rewritten to the public registry and the integrity hashes are unchanged.'\n- runtime-scorecard.md: 'Re-resolve it from a public network before depending on it.'",
+      "metadata": {
+        "branch": "spike/effect"
+      },
+      "node_type": "observation",
+      "status": "completed",
+      "title": "The Effect lockfile was resolved through a non-public registry mirror",
+      "updated_at": "2026-12-17T00:45:43-07:00"
+    },
+    "c5e5c9f9-bd6f-4991-b4a7-1c4d01f2d60a": {
+      "author": "Christopher Chalcraft",
+      "change_id": "c5e5c9f9-bd6f-4991-b4a7-1c4d01f2d60a",
+      "created_at": "2026-12-17T02:26:10-07:00",
+      "description": "Merged to main in 73057f7.\n\nSources:\n- 73057f7: 'Record the accepted commit-trailer exception in the public-repo-hygiene behavior.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "The trailer exception is documented and merged; any other private context is still a leak",
+      "updated_at": "2026-12-17T02:26:10-07:00"
+    },
+    "c6744170-36ad-4224-a6b4-1b1ecf998f90": {
+      "author": "Christopher Chalcraft",
+      "change_id": "c6744170-36ad-4224-a6b4-1b1ecf998f90",
+      "created_at": "2026-12-17T01:00:00-07:00",
+      "description": "The release must run from COS_BIN without an absolute path in the repo, and the daemon tests send signals to the process. The result is a 32 MB self-contained release, but every cos call boots the BEAM, which later drives the cold-start gap.\n\nSources:\n- acac6a5: 'The release has to run from COS_BIN without an absolute path in the repo'",
+      "metadata": {
+        "branch": "spike/elixir"
+      },
+      "node_type": "decision",
+      "status": "completed",
+      "title": "How should the Elixir CLI be packaged?",
+      "updated_at": "2026-12-17T15:54:13.902330-07:00"
+    },
+    "c9bf9df1-f287-4835-95ee-37d104bd4434": {
+      "author": "Christopher Chalcraft",
+      "change_id": "c9bf9df1-f287-4835-95ee-37d104bd4434",
+      "created_at": "2026-12-17T00:57:39-07:00",
+      "description": "Draft PR #2, never merged. Eleven imports from unstable modules sit on the critical path (HttpApi and HttpRouter, effect/ai MCP, Effect SQL and its SQLite driver, the Bun HTTP server). Of 15 ergonomics events, 11 were generated-code corrections, several of them stale Effect 3 habits.\n\nSources:\n- PR #2: 'Eleven imports from unstable modules sit on the critical path'\n- spikes/effect/NOTES.md: 'Code causes: stale or guessed Effect 4 or Effect 3 API (4...)'",
+      "metadata": {
+        "branch": "spike/effect"
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "Effect variant: 46/46, kill -9 resume 20/20, 1,490 lines, one 86 MB binary",
+      "updated_at": "2026-12-17T00:57:39-07:00"
+    },
+    "d2dcad60-e935-4f5f-87ba-20b1fef52321": {
+      "author": "Christopher Chalcraft",
+      "change_id": "d2dcad60-e935-4f5f-87ba-20b1fef52321",
+      "created_at": "2026-12-17T01:00:00-07:00",
+      "description": "A 12-line bin/cos that execs the release's launcher in eval mode; exec keeps the BEAM's PID so kill -9 and SIGTERM reach it.\n\nSources:\n- acac6a5: 'exec keeps the BEAM's PID, so signals reach it.'",
+      "metadata": {
+        "branch": "spike/elixir"
+      },
+      "node_type": "option",
+      "status": "completed",
+      "title": "Package as a Mix release plus a path-relative launcher",
+      "updated_at": "2026-12-17T15:54:12.800046-07:00"
+    },
+    "d44da93a-c45e-4f3a-83c3-4678f3337a3a": {
+      "author": "Christopher Chalcraft",
+      "change_id": "d44da93a-c45e-4f3a-83c3-4678f3337a3a",
+      "created_at": "2026-12-17T01:45:48-07:00",
+      "description": "Both variants pass the crash and lease tests because of the append-only log, the lease and the unique completion index (events_once in store.sql). Elixir uses Oban only to fire ticks; Effect uses an in-process Schedule. Neither needed a workflow engine, which bears out ADR-0002's rejection of a workflow engine as the source of truth.\n\nSources:\n- runtime-scorecard.md: 'Durability came from the design, not the runtime.'\n- ADR-0003 Results: 'neither needed a workflow engine.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "observation",
+      "status": "completed",
+      "title": "Durability came from ADR-0002's event log and lease, not from either runtime",
+      "updated_at": "2026-12-17T01:45:48-07:00"
+    },
+    "d6373bdf-ab4c-4bfe-9fbd-4ddd6d7a64bd": {
+      "author": "Christopher Chalcraft",
+      "change_id": "d6373bdf-ab4c-4bfe-9fbd-4ddd6d7a64bd",
+      "created_at": "2026-12-17T00:57:37-07:00",
+      "description": "Two executions with the same key ran the handler once, but the only engine shipped in effect/workflow is in memory. Durable execution in v4 goes through effect/cluster with SQL message storage, a larger and unstable surface. The tick kept its own lease and event log.\n\nSources:\n- spikes/effect/NOTES.md: 'That shows deduplication in one process. It does not show durability across a kill -9: the only engine shipped in effect/workflow is in memory.'",
+      "metadata": {
+        "branch": "spike/effect"
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "effect/workflow dedupes within one process; crash durability would need effect/cluster",
+      "updated_at": "2026-12-17T00:57:37-07:00"
+    },
+    "d93962fe-254b-451f-a7d8-c4b17d629710": {
+      "author": "Christopher Chalcraft",
+      "change_id": "d93962fe-254b-451f-a7d8-c4b17d629710",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "Adds scripts/leak-scan.sh with offline bats tests and wires it into just check, alongside the public-repo-hygiene behavior.\n\nSources:\n- 5f74b56: 'a public-repo leak gate'",
+      "metadata": {
+        "branch": "main",
+        "commit": "5f74b5664e25f02ec895cd86b451c7d146a823c42b0c61d17071c8448cc271b7",
+        "files": [
+          "scripts/leak-scan.sh",
+          "tests/repo/leak_scan.bats",
+          "justfile",
+          ".agents/behaviors/public-repo-hygiene/BEHAVIOR.md"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Add the leak scan, its bats tests and the just check gate",
+      "updated_at": "2026-12-17T15:53:32.639785-07:00"
+    },
+    "ded32dce-cb96-4e77-afaa-7f3e9c07d9bf": {
+      "author": "Christopher Chalcraft",
+      "change_id": "ded32dce-cb96-4e77-afaa-7f3e9c07d9bf",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "Rejected in ADR-0003 unless the spike showed a clear split.\n\nSources:\n- ADR-0003: 'Two toolchains to maintain for one person; rejected unless the spike shows a clear split.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "option",
+      "status": "rejected",
+      "title": "Hybrid: an Elixir core with Effect clients",
+      "updated_at": "2026-12-17T15:53:43.831193-07:00"
+    },
+    "df6b451c-7c23-4ed4-a425-cead2b037466": {
+      "author": "Christopher Chalcraft",
+      "change_id": "df6b451c-7c23-4ed4-a425-cead2b037466",
+      "created_at": "2026-12-17T01:29:02-07:00",
+      "description": "Cos.Ops is the one set of operations behind CLI, REST and MCP; gate answers are human only. The daemon runs Oban with the Lite engine and cron plugin, an optional interval ticker and Bandit on 127.0.0.1; the REST router has no gate or control routes.\n\nSources:\n- e84a7a2: 'Every surface (CLI, REST, MCP) must map onto one set of operations'\n- c36236b: 'a hand-rolled MCP server (JSON-RPC lines) with the six contract tools.'",
+      "metadata": {
+        "branch": "spike/elixir",
+        "commit": "c36236babb5532a0e1b532d905c7659f9430ac34e63bd5671a6196978e56aef5",
+        "files": [
+          "spikes/elixir/lib/cos/ops.ex",
+          "spikes/elixir/lib/cos/cli.ex",
+          "spikes/elixir/lib/cos/daemon.ex",
+          "spikes/elixir/lib/cos/mcp.ex",
+          "spikes/elixir/lib/cos/rest.ex"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Elixir: ops, CLI, daemon (Oban Lite + Cron, Bandit) and hand-rolled MCP",
+      "updated_at": "2026-12-17T15:54:19.256324-07:00"
+    },
+    "e2a72201-581d-4716-9bdf-e767c9e71673": {
+      "author": "Christopher Chalcraft",
+      "change_id": "e2a72201-581d-4716-9bdf-e767c9e71673",
+      "created_at": "2026-12-16T23:01:12-07:00",
+      "description": "Rejected in ADR-0001.\n\nSources:\n- ADR-0001: 'Good for in-session reasoning, but a graph of nodes is a poor place for a durable, reviewable architecture argument.'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "option",
+      "status": "rejected",
+      "title": "Use deciduous only, without ADRs",
+      "updated_at": "2026-12-17T15:53:15.114949-07:00"
+    },
+    "e488bbd6-fee7-4692-8859-364e0efa740f": {
+      "author": "Christopher Chalcraft",
+      "change_id": "e488bbd6-fee7-4692-8859-364e0efa740f",
+      "created_at": "2026-12-17T01:28:57-07:00",
+      "description": "Embeds store.sql at compile time, appends inside immediate transactions, takes the lease with an upsert and renews it every TTL/3 from an unlinked process (a linked one would kill the tick). Agent stations run as a Jido 2.x action around the fake ModelProvider. Oban's tables get their own oban.db so cos.db stays exactly store.sql.\n\nSources:\n- bdb6b5e: 'renew it from an unlinked heartbeat every TTL/3'\n- spikes/elixir/NOTES.md: 'The lease in cos.db, not Oban, decides who ticks'",
+      "metadata": {
+        "branch": "spike/elixir",
+        "commit": "bdb6b5ecf6930607a59466fbfe40714bb8d792854f48b8d4d66038c01c755d57",
+        "files": [
+          "spikes/elixir/lib/cos/store.ex",
+          "spikes/elixir/lib/cos/lease.ex",
+          "spikes/elixir/lib/cos/tick.ex"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Elixir: event store, lease with an unlinked heartbeat, and tick",
+      "updated_at": "2026-12-17T15:54:17.534995-07:00"
+    },
+    "e585340d-eeb9-4619-a6a1-574dea140268": {
+      "author": "Christopher Chalcraft",
+      "change_id": "e585340d-eeb9-4619-a6a1-574dea140268",
+      "created_at": "2026-12-17T01:29:03-07:00",
+      "description": "Adds the path-relative launcher that execs the Mix release.\n\nSources:\n- acac6a5: 'Add spikes/elixir/bin/cos, a path-relative launcher that execs the Mix release's own launcher in eval mode.'",
+      "metadata": {
+        "branch": "spike/elixir",
+        "commit": "acac6a5e8c61da77ee9718210b696de848d5d55004062546ee73a50b4f570a51",
+        "files": [
+          "spikes/elixir/bin/cos"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Elixir: add the release launcher bin/cos",
+      "updated_at": "2026-12-17T15:54:19.807694-07:00"
+    },
+    "ebba04e5-5d75-4e67-bae1-c4baccca8bae": {
+      "author": "Christopher Chalcraft",
+      "change_id": "ebba04e5-5d75-4e67-bae1-c4baccca8bae",
+      "created_at": "2026-12-17T00:57:37-07:00",
+      "description": "ADR-0003 asked for a short trial of the durable workflow engine. One station ran as a Workflow with an idempotency key on the in-memory engine.\n\nSources:\n- 3eb317c: 'Repeating the execution ran the handler once. Cross-process durability needs the cluster SQL engine, which the time box did not cover'",
+      "metadata": {
+        "branch": "spike/effect",
+        "commit": "3eb317ca56af87dc6bc2d7e4eeed5659dd23acd5dbd39fb424102c1f45fe1fc9",
+        "files": [
+          "spikes/effect/trials/workflow-station.ts"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Effect: trial effect/workflow for one station",
+      "updated_at": "2026-12-17T15:53:51.813456-07:00"
+    },
+    "f05434ee-2997-4dff-9282-b60957d2c608": {
+      "author": "Christopher Chalcraft",
+      "change_id": "f05434ee-2997-4dff-9282-b60957d2c608",
+      "created_at": "2026-12-17T01:29:07-07:00",
+      "description": "Draft PR #3, never merged. No beta modules on the critical path, but several 0.x packages (ecto_sqlite3, exqlite, ex_json_schema, plus some only Jido pulls in). Once failed the concurrent-tick test under heavy load from cold-start time, mitigated by booting fewer applications.\n\nSources:\n- spikes/elixir/NOTES.md: 'cos domains (final build, 10 runs) 519 ms (median about 850 ms)'\n- spikes/elixir/NOTES.md: 'Cause: cold-start time, not logic. Mitigated by booting fewer applications; not eliminated.'",
+      "metadata": {
+        "branch": "spike/elixir"
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "Elixir variant: 46/46, kill -9 resume 20/20, 2,188 lines, 32 MB release, ~850 ms cold start",
+      "updated_at": "2026-12-17T01:29:07-07:00"
+    },
+    "f4c8803e-2f41-480b-8614-3ac985976f5a": {
+      "author": "Christopher Chalcraft",
+      "change_id": "f4c8803e-2f41-480b-8614-3ac985976f5a",
+      "created_at": "2026-12-17T02:26:10-07:00",
+      "description": "The recommendation asks first to fix the fail-open kill reading and add its acceptance test, keep the unstable HTTP, MCP and SQL modules behind ports with Effect's minor version pinned, tighten the contract where the variants diverged, re-resolve bun.lock publicly and remove Elixir from devenv.nix. The last box on issue #1 (owner decision) is still open, so no runtime decision node exists yet.\n\nSources:\n- ADR-0003: 'Adopt Effect 4 on Bun, keeping durability in the event log rather than effect/workflow.'\n- issue #1: '[ ] Owner decision on ADR-0003'",
+      "metadata": {
+        "branch": "main"
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "ADR-0003 recommends Effect 4 on Bun and stays Proposed for the owner",
+      "updated_at": "2026-12-17T02:26:10-07:00"
+    },
+    "fe72a2de-6dd5-4d99-b2c6-fb48064082fc": {
+      "author": "Christopher Chalcraft",
+      "change_id": "fe72a2de-6dd5-4d99-b2c6-fb48064082fc",
+      "created_at": "2026-12-17T02:24:31-07:00",
+      "description": "With packages counted for both, the Jido-only packages left out, the projected thin client at 5 and criterion 9 favouring Elixir, Elixir scores 84 and Effect 83. Otherwise Effect leads.\n\nSources:\n- runtime-scorecard.md: 'Elixir leads only when several of these go its way at once, and then by one point.'",
+      "metadata": {
+        "branch": "docs/spike-results"
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "Scorecard figures traced to sources; Elixir leads only if several assumptions go its way at once",
+      "updated_at": "2026-12-17T02:24:31-07:00"
+    }
+  },
   "tags": {},
   "themes": {},
   "version": 1
