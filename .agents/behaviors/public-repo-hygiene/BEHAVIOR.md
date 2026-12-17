@@ -32,8 +32,9 @@ Before writing, committing or pushing:
 - **Private packs load at runtime** through `COS_DOMAIN_PATHS`; they are never copied in.
 - **A failed or incomplete scan is a failure.** Exit 2 ("scan incomplete") never counts as clean.
 - **One accepted exception:** a `Co-authored-by:` trailer that the owner's tooling requires on
-  agent commits. It names a tool, not content. The owner accepted it on 2026-12-16, and the leak
-  scan skips those lines. Any other private context in a commit message is still a leak.
+  agent commits. It names an internal tool and the employer's email domain, but no work content.
+  The owner accepted it on 2026-12-16, before the first push, and the leak scan skips those lines.
+  Any other private context in a commit message is still a leak.
 
 ## Execution
 

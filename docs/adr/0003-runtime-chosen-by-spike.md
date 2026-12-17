@@ -52,8 +52,9 @@ spike branches are draft PRs [#3](https://github.com/cchalc/chief-of-staff/pull/
   kill -9 resume test 20 times out of 20. Durability came from ADR-0002's event log and lease and
   the store's unique completion index; neither needed a workflow engine.
 - Weighted score: **Effect 84, Elixir 77**. Effect leads under every single variation of the
-  scoring the scorecard lists. Elixir leads only when several go its way at once.
-- Effect wins on CLI cold start (median 150 ms against 827 ms), fewer unstable or pre-1.0
+  scoring the scorecard lists. Elixir leads only when several go its way at once, and then by one
+  point (84 to 83).
+- Effect wins on CLI cold start (median 149 ms against 824 ms), fewer unstable or pre-1.0
   packages (3 against 9), code size (1,490 lines against 2,188) and single-binary packaging.
 - Elixir wins on agent errors that reached a run (3 against 9), and it read the contract
   fail-closed where Effect did not: Effect let a human id that is in no pack's `approvers` lift a
@@ -75,8 +76,9 @@ these first:
 5. Remove Elixir from `devenv.nix`.
 
 Choose **Elixir/OTP** instead if the actor model and OTP supervision of many long-lived watchers
-matter more than the scored criteria. In that case, build the thin-client CLI first (it closes the
-cold-start gap), and accept the 0.x SQLite, YAML and JSON-Schema libraries.
+matter more than the scored criteria. In that case, build the thin-client CLI first and measure
+it (it is meant to close the cold-start gap), and accept the 0.x SQLite, YAML and JSON-Schema
+libraries.
 
 ## Options considered
 

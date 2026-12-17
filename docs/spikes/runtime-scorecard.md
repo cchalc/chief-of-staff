@@ -22,8 +22,9 @@ this page and ADR-0003 are what `main` keeps.
 ## Criteria
 
 Weights sum to 100. Score each 1 (poor) to 5 (excellent); weighted total = Σ weight × score / 5.
-The definitions for criteria 3, 4, 8 and 9 were tightened on 2026-12-17, after an independent
-review found that the first scoring had counted the two variants on different bases.
+The definitions for criteria 3, 4, 8 and 9, including their bands, were set on 2026-12-17, after
+the measurements and after an independent review found that the first scoring had counted the two
+variants on different bases.
 
 | # | Criterion | Weight | How it is measured |
 | :-- | :-- | --: | :-- |
@@ -34,7 +35,7 @@ review found that the first scoring had counted the two variants on different ba
 | 5 | Size and clarity | 10 | Non-test lines of code; the core's `decide`/`transition` readable on their own |
 | 6 | CLI cold start | 5 | Median of `hyperfine --runs 20 "cos domains"` (run with 30, head to head) |
 | 7 | Packaging for launchd | 5 | Steps from clean checkout to a single runnable artefact; artefact size |
-| 8 | MCP and REST effort | 5 | Lines of code on the two surfaces |
+| 8 | MCP and REST effort | 5 | Lines of code on the two surfaces: up to 150 → 5, 151–200 → 4, 201–300 → 3, 301–400 → 2, over 400 → 1 |
 | 9 | Fit for later work | 5 | How naturally real domains (mail, calendars, files) and supervision would grow from it. No count exists yet, so both score 4 (neutral) |
 
 ## Results
@@ -50,12 +51,12 @@ agent log.
 | :-- | :-- | --: | :-- | :-- | :-- |
 | 1 | Acceptance pass rate | 25 | 5 | 5 | Five interleaved full runs each: Elixir 5 × 46/46, Effect 5 × 46/46. While it was being built, Elixir once failed the concurrent-tick test (45/46) under load; it passed in every later run. A full run takes about 4 minutes for Elixir and about 1 for Effect |
 | 2 | Crash and resume | 15 | 5 | 5 | The kill -9 test, 20 consecutive runs: Elixir 20/20, Effect 20/20 |
-| 3 | Dependency stability | 15 | 2 | 3 | Elixir: 9 of 34 packages. Seven are 0.x on the core path (`ecto_sqlite3` 0.27, `exqlite` 0.44, `ex_json_schema` 0.11, `yamerl` 0.10, `websock` 0.5) or under Jido at the agent step (`zoi`, `splode`, `time_zone_info`, `multigraph`), plus 2 build-only (not counted). Effect: 3 of 17 packages (`effect`, `@effect/sql-sqlite-bun`, `@effect/platform-bun`) host the 11 unstable module imports, covering the HTTP server, HttpApi, the MCP server and the SQLite driver. No 0.x packages |
-| 4 | Agent ergonomics | 15 | 4 | 3 | Code errors that reached a run: Elixir 3 (a module attribute held functions, Logger wrote to stdout, SQLite pool lock), Effect 9, 4 of them stale or guessed Effect 4 APIs. Caught by the agent first, not counted: Elixir 3, Effect 2. Whole build windows: Effect about 33 minutes, Elixir about 68 (Elixir also wrote 12 unit tests; it did not record when it first reached 46/46) |
+| 3 | Dependency stability | 15 | 2 | 3 | Elixir: 9 of 34 packages are 0.x: five on the core path (`ecto_sqlite3` 0.27, `exqlite` 0.44, `ex_json_schema` 0.11, `yamerl` 0.10, `websock` 0.5) and four under Jido at the agent step (`zoi`, `splode`, `time_zone_info`, `multigraph`). Two build-only 0.x packages are not counted. Effect: 3 of 17 packages (`effect`, `@effect/sql-sqlite-bun`, `@effect/platform-bun`) host the 11 unstable module imports, covering the HTTP server, HttpApi, the MCP server and the SQLite driver. No 0.x packages |
+| 4 | Agent ergonomics | 15 | 4 | 3 | Code errors that reached a run: Elixir 3 (a module attribute held functions, Logger wrote to stdout, SQLite pool lock), Effect 9, 3 of them stale Effect 3 habits. Caught by the agent first, not counted: Elixir 3, Effect 2. From launch (00:23) to the final report: Effect 39 minutes, Elixir 68 (Elixir also wrote 12 unit tests; neither recorded when it first reached 46/46) |
 | 5 | Size and clarity | 10 | 3 | 4 | Non-test code: Elixir 2,188 lines (`lib/`), Effect 1,490 lines (`src/`). Both cores are pure `decide`/`transition`/fold with no I/O; only Elixir's has unit tests |
-| 6 | CLI cold start | 5 | 2 | 5 | `hyperfine --warmup 3 --runs 30`, `cos domains`, run head to head: Elixir median 827 ms (min 369), Effect median 150 ms (min 97). An earlier 20-run pass in each variant's measurement gave means of 969 ms and 215 ms |
+| 6 | CLI cold start | 5 | 2 | 5 | `hyperfine --warmup 3 --runs 30`, `cos domains`, run head to head: Elixir median 824 ms (min 369), Effect median 149 ms (min 97) (hyperfine summary medians). An earlier 20-run pass in each variant's measurement gave means of 969 ms and 215 ms |
 | 7 | Packaging for launchd | 5 | 4 | 5 | Elixir: `MIX_ENV=prod mix release` gives a 32 MB self-contained release, plus a 12-line launcher script. Effect: `bun build --compile` gives one 86 MB executable |
-| 8 | MCP and REST effort | 5 | 3 | 4 | Elixir: 223 lines (hand-rolled MCP `mcp.ex` 152, chosen over the Elixir MCP libraries; Bandit + Plug `rest.ex` 71). Effect: about 159 lines (library MCP server `mcp.ts` 86; HttpApi in `daemon.ts`, about 73), on unstable modules |
+| 8 | MCP and REST effort | 5 | 3 | 4 | Elixir: 223 lines (hand-rolled MCP `mcp.ex` 152, chosen over the Elixir MCP libraries; Bandit + Plug `rest.ex` 71). Effect: 159 lines (library MCP server `mcp.ts` 86; HttpApi in `daemon.ts` lines 14–86, 73), on unstable modules |
 | 9 | Fit for later work | 5 | 4 | 4 | Neutral; see the criterion. For: OTP supervision and Oban durable jobs suit long-lived watchers. For TypeScript: the larger integration ecosystem. Against Effect: its durable-execution path (`effect/workflow` with `effect/cluster`) is unstable, and the trial used only the non-durable in-memory engine |
 | | **Weighted total** (Σ weight × score / 5) | 100 | **77** | **84** | |
 
@@ -93,11 +94,13 @@ agent log.
 - **How dependency stability is counted.** Counting Effect's 11 unstable modules instead of its 3
   packages scores Effect 1 there: Effect 78, Elixir 77. Leaving out the four packages that only
   Jido pulls in scores Elixir 3: Effect 84, Elixir 80.
-- **Cold start.** Made irrelevant for Elixir by a thin client (`cos` talking to the running daemon
-  instead of booting the BEAM per call), Elixir's criterion 6 rises to 5 and it reaches 80. The
-  thin client is not built.
+- **Cold start (a projection, not a measurement).** A thin client (`cos` talking to the running
+  daemon instead of booting the BEAM per call) might make Elixir's cold start competitive. If it
+  scored 5 on criterion 6, Elixir would reach 80. The thin client is not built or measured.
 - **Criterion 9.** It is the only criterion that would favour Elixir on judgment. Scoring Elixir 5
   and Effect 3 there gives Effect 83, Elixir 78.
-- **Combined.** Elixir leads only when several of these go its way at once. For example, module
-  counting, a thin client and criterion 9 in its favour give Elixir 81 and Effect 77.
+- **Combined, on one basis.** Elixir leads only when several of these go its way at once, and then
+  by one point. With packages counted for both, the four Jido-only packages left out, the projected
+  thin client at 5, and criterion 9 at 5 for Elixir and 3 for Effect, Elixir scores 84 and Effect
+  83.
 - **Effect's unstable modules going stable** raises Effect's criterion 3 to 4 or 5.
