@@ -2,10 +2,8 @@
   # cachix management needs trusted-user in nix.conf; off so devenv evaluates without it.
   cachix.enable = false;
 
-  # Both spike runtimes live in one shell until ADR-0003 picks one; then the loser is removed.
+  # The runtime is Elixir/OTP (ADR-0003). Bun was removed with the Effect spike.
   languages.elixir.enable = true;
-  languages.javascript.enable = true;
-  languages.javascript.bun.enable = true;
 
   packages = [
     pkgs.just

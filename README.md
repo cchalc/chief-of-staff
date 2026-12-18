@@ -25,8 +25,8 @@ need a few steps and, often, a decision from you. This project treats that strea
 - Agent sessions (Claude Code, pi, scheduled automations) drive it through one CLI, `cos`, or an
   MCP server or localhost REST API that map onto the same operations.
 
-Status: foundation and contracts are done; the runtime (Elixir/OTP or Effect TS) is being chosen by
-a spike. See [ADR-0003](docs/adr/0003-runtime-chosen-by-spike.md).
+Status: foundation and contracts are done; the runtime is Elixir/OTP, chosen after a two-variant
+spike. See [ADR-0003](docs/adr/0003-runtime-chosen-by-spike.md).
 
 ## Install
 

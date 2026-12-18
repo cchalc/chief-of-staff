@@ -21,3 +21,10 @@ All notable changes to this project are documented here. The format follows
   Claude Code commands and hooks, and its MCP server in `.mcp.json`.
 - Runtime spike results: the scorecard is filled in for the Elixir/OTP and Effect TS variants (both
   46/46), and ADR-0003 has the results and recommends Effect 4 on Bun (still Proposed).
+- ADR-0004 (Proposed): Jido orchestrates one agent per factory, with state rebuilt from the event
+  log.
+
+### Changed
+
+- ADR-0003 is Accepted: the owner chose Elixir/OTP over the scored recommendation. Bun is removed
+  from the dev shell.

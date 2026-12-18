@@ -1,6 +1,6 @@
 # 0003. Choose the runtime by a two-variant spike
 
-**Status:** Proposed
+**Status:** Accepted (owner, 2026-12-17): Elixir/OTP, see "Owner's decision"
 **Date:** 2026-12-16
 **Supersedes:** none
 **Superseded by:** none
@@ -27,7 +27,7 @@ in how stable those parts are.
 
 ## Decision
 
-Pending the owner's decision on the results below. The spike:
+The owner decided on 2026-12-17 after the results below (see "Owner's decision"). The spike:
 
 1. Builds the same thin slice twice, against the same contracts (`docs/cli-contract.md`,
    `schemas/`, `domains/hello/`):
@@ -80,6 +80,24 @@ matter more than the scored criteria. In that case, build the thin-client CLI fi
 it (it is meant to close the cold-start gap), and accept the 0.x SQLite, YAML and JSON-Schema
 libraries.
 
+### Owner's decision (2026-12-17)
+
+The owner chose **Elixir/OTP** for the core and daemon, against the weighted score, as the
+alternative above allows. The reasons are judgment, not a rescoring: the actor model and OTP
+supervision suit many long-lived factories and watchers (criterion 9), and the spike split along
+that line. Effect won shell concerns (cold start, packaging, lines on the MCP and REST surfaces)
+and was weakest on its durable and actor-like modules; Elixir had fewer agent errors reach a run
+and read the contract fail-closed. The scores above stand as measured.
+
+1. Elixir/OTP is the runtime for `cos`, the daemon and the core. The CLI stays an Elixir release;
+   build a thin client only if measured cold start becomes a problem.
+2. Jido orchestrates the factories, over the event log: see
+   [ADR-0004](0004-jido-orchestrates-factories-over-the-event-log.md).
+3. Before real domains: add the acceptance test that a non-approver human cannot lift a kill or
+   relax a mode, and tighten the contract where the variants diverged (the scorecard's findings).
+4. A human UI is deferred to its own ADR, which also picks its stack. Whatever it is, it is a
+   separate client over REST, not MCP: by contract MCP can never answer a gate.
+
 ## Options considered
 
 - **Elixir/OTP + Oban, Jido at the edge.** Most mature durability on SQLite, native supervision
@@ -94,4 +112,6 @@ libraries.
 
 - Real domains wait until the spike ends and this ADR is accepted.
 - The acceptance suite becomes the regression gate whichever runtime wins.
-- The losing toolchain is removed from `devenv.nix` when this ADR is accepted.
+- The losing toolchain is removed from `devenv.nix` when this ADR is accepted. (Done
+  2026-12-17: Bun and JavaScript removed. The UI ADR may add a TypeScript toolchain back for the
+  client only.)
