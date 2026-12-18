@@ -1,5 +1,15 @@
 {
   "edges": {
+    "058119a9cdf03105140b": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:28:49.466446-07:00",
+      "edge_id": "058119a9cdf03105140b",
+      "edge_type": "leads_to",
+      "from_change_id": "442384df-328c-4b3a-b831-cae5eccda01a",
+      "rationale": "Where Jido sits",
+      "to_change_id": "f174406e-ef92-4023-832c-dd23b4f6d43d",
+      "weight": 1.0
+    },
     "06e468428a8f925b295a": {
       "author": "Christopher Chalcraft",
       "created_at": "2026-12-17T15:53:51.612136-07:00",
@@ -8,6 +18,16 @@
       "from_change_id": "0f8d3562-0b73-4967-b2ba-bb00ee249817",
       "rationale": "Effect variant of the spike",
       "to_change_id": "ebba04e5-5d75-4e67-bae1-c4baccca8bae",
+      "weight": 1.0
+    },
+    "0945788e63b1c54e59c2": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:41:55.363859-07:00",
+      "edge_id": "0945788e63b1c54e59c2",
+      "edge_type": "leads_to",
+      "from_change_id": "53002cea-bbae-49f5-9d47-bd2825b7041e",
+      "rationale": "Contract tightening required by ADR-0003",
+      "to_change_id": "b9ab9fc9-6351-42b5-bcf9-7dce292a7bb3",
       "weight": 1.0
     },
     "0b95ec15832d8ceb1fc1": {
@@ -68,6 +88,16 @@
       "from_change_id": "1e0a2add-983e-449b-9cf6-be7d35f638b7",
       "rationale": "must fix the fail-open reading first",
       "to_change_id": "5430e4f6-f7c0-4b93-adeb-d3852f20c9f1",
+      "weight": 1.0
+    },
+    "134285d13f7ec43849c3": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T22:05:38.536691-07:00",
+      "edge_id": "134285d13f7ec43849c3",
+      "edge_type": "chosen",
+      "from_change_id": "4e003293-587f-4f53-a812-c9738d9508ed",
+      "rationale": "Owner's choice; repo already matches the tutorial's no-server mode",
+      "to_change_id": "e56f4d88-ad28-4738-87e3-f01db90b6abf",
       "weight": 1.0
     },
     "1370c76c3e105b74bcee": {
@@ -140,6 +170,16 @@
       "to_change_id": "c6744170-36ad-4224-a6b4-1b1ecf998f90",
       "weight": 1.0
     },
+    "19d0ecd5c946d13aec5d": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:28:50.044060-07:00",
+      "edge_id": "19d0ecd5c946d13aec5d",
+      "edge_type": "rejected",
+      "from_change_id": "f174406e-ef92-4023-832c-dd23b4f6d43d",
+      "rationale": "Owner wants Jido to orchestrate factories",
+      "to_change_id": "f79d4362-d12e-43b3-9127-367aab63894a",
+      "weight": 1.0
+    },
     "1bb433197a1e20a13dd1": {
       "author": "Christopher Chalcraft",
       "created_at": "2026-12-17T15:53:10.292347-07:00",
@@ -210,6 +250,16 @@
       "to_change_id": "92883db8-5f94-4b26-9d18-98aae6e9a29c",
       "weight": 1.0
     },
+    "26321e4ef089ef7fd98b": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:28:49.579320-07:00",
+      "edge_id": "26321e4ef089ef7fd98b",
+      "edge_type": "leads_to",
+      "from_change_id": "442384df-328c-4b3a-b831-cae5eccda01a",
+      "rationale": "Where Jido sits",
+      "to_change_id": "d5fe9086-d7c0-468c-bb7e-33bd21ac721a",
+      "weight": 1.0
+    },
     "2c1a7ba7d420ff61901d": {
       "author": "Christopher Chalcraft",
       "created_at": "2026-12-17T15:53:19.719007-07:00",
@@ -230,6 +280,16 @@
       "to_change_id": "ded32dce-cb96-4e77-afaa-7f3e9c07d9bf",
       "weight": 1.0
     },
+    "2e1f4eee77a3bf71e2dd": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:33:53.784955-07:00",
+      "edge_id": "2e1f4eee77a3bf71e2dd",
+      "edge_type": "leads_to",
+      "from_change_id": "f79d4362-d12e-43b3-9127-367aab63894a",
+      "rationale": "Records the Jido decision as ADR-0004",
+      "to_change_id": "df97e597-6575-40cf-b9fa-1b22ce7c4dad",
+      "weight": 1.0
+    },
     "2f4208ee2ade0f2db58a": {
       "author": "Christopher Chalcraft",
       "created_at": "2026-12-17T15:54:17.284625-07:00",
@@ -248,6 +308,16 @@
       "from_change_id": "c9bf9df1-f287-4835-95ee-37d104bd4434",
       "rationale": "evidence for the scorecard",
       "to_change_id": "8bf882ce-a393-45a9-9210-d063b28c1adc",
+      "weight": 1.0
+    },
+    "30efd7831c1518e279fe": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T22:07:33.598573-07:00",
+      "edge_id": "30efd7831c1518e279fe",
+      "edge_type": "leads_to",
+      "from_change_id": "bab05727-35a7-4b5f-9b01-d7fc1ff12b99",
+      "rationale": "Result",
+      "to_change_id": "997a3d9c-30b2-4518-8db2-3a16a61e9e65",
       "weight": 1.0
     },
     "344b5888c7074df2cf80": {
@@ -340,6 +410,16 @@
       "to_change_id": "d2dcad60-e935-4f5f-87ba-20b1fef52321",
       "weight": 1.0
     },
+    "3ed1cca26801216a5a37": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:28:49.938093-07:00",
+      "edge_id": "3ed1cca26801216a5a37",
+      "edge_type": "chosen",
+      "from_change_id": "4db469d5-6e8d-4a85-b03e-f34500d4c75d",
+      "rationale": "Owner chose Jido as orchestrator; event log stays the source of truth (ADR-0002)",
+      "to_change_id": "f79d4362-d12e-43b3-9127-367aab63894a",
+      "weight": 1.0
+    },
     "42aac03ee6bc493e5b6c": {
       "author": "Christopher Chalcraft",
       "created_at": "2026-12-17T15:54:39.504645-07:00",
@@ -350,6 +430,26 @@
       "to_change_id": "5e4fd2ac-41c7-4e41-8658-7624794c1990",
       "weight": 1.0
     },
+    "4500d26c0956432b18a2": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T22:07:33.350178-07:00",
+      "edge_id": "4500d26c0956432b18a2",
+      "edge_type": "leads_to",
+      "from_change_id": "e56f4d88-ad28-4738-87e3-f01db90b6abf",
+      "rationale": "Implements the decision",
+      "to_change_id": "bab05727-35a7-4b5f-9b01-d7fc1ff12b99",
+      "weight": 1.0
+    },
+    "484c9276fc7f7d4aad14": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:37:49.982208-07:00",
+      "edge_id": "484c9276fc7f7d4aad14",
+      "edge_type": "leads_to",
+      "from_change_id": "75f7d09e-7e82-492c-9a50-44b8f32d0167",
+      "rationale": "Result",
+      "to_change_id": "c2031d49-2d3b-4e11-88be-d90eed6f7de1",
+      "weight": 1.0
+    },
     "4fb4a5a5cfa356978502": {
       "author": "Christopher Chalcraft",
       "created_at": "2026-12-17T15:53:22.144426-07:00",
@@ -358,6 +458,16 @@
       "from_change_id": "84d4f881-a40e-4e94-a66a-cc0787bb99b3",
       "rationale": "ties the data model to a runtime before ADR-0003",
       "to_change_id": "307c49fb-4c43-45a6-9319-62093907474b",
+      "weight": 1.0
+    },
+    "52e0247337c5b8b51a41": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:28:50.698588-07:00",
+      "edge_id": "52e0247337c5b8b51a41",
+      "edge_type": "leads_to",
+      "from_change_id": "442384df-328c-4b3a-b831-cae5eccda01a",
+      "rationale": "Constraint recorded for the later UI ADR",
+      "to_change_id": "f9ac4988-df97-433e-bd18-649c6680308d",
       "weight": 1.0
     },
     "53cb111cdeec4862af0f": {
@@ -460,6 +570,16 @@
       "to_change_id": "85894c40-65df-4f44-8815-ad8d5af52554",
       "weight": 1.0
     },
+    "7646158bdeee1b7129fb": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:28:48.575061-07:00",
+      "edge_id": "7646158bdeee1b7129fb",
+      "edge_type": "rejected",
+      "from_change_id": "5430e4f6-f7c0-4b93-adeb-d3852f20c9f1",
+      "rationale": "Effect's wins were shell concerns; its durable/actor modules are unstable",
+      "to_change_id": "53002cea-bbae-49f5-9d47-bd2825b7041e",
+      "weight": 1.0
+    },
     "76ec87a37b6855e2beb8": {
       "author": "Christopher Chalcraft",
       "created_at": "2026-12-17T15:53:55.944486-07:00",
@@ -488,6 +608,26 @@
       "from_change_id": "c2fcc0cf-ee95-4a96-8217-d50900052f1f",
       "rationale": "a runtime must be chosen",
       "to_change_id": "604e4a81-0c28-4ac6-9488-c418ed7daff8",
+      "weight": 1.0
+    },
+    "81b196e7531116cf6179": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:28:48.768972-07:00",
+      "edge_id": "81b196e7531116cf6179",
+      "edge_type": "leads_to",
+      "from_change_id": "442384df-328c-4b3a-b831-cae5eccda01a",
+      "rationale": "Runtime decision for this goal",
+      "to_change_id": "53002cea-bbae-49f5-9d47-bd2825b7041e",
+      "weight": 1.0
+    },
+    "880f95d0f40906a6b690": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:28:48.469147-07:00",
+      "edge_id": "880f95d0f40906a6b690",
+      "edge_type": "chosen",
+      "from_change_id": "5032c24e-679f-4c00-bc07-829c1333e5b0",
+      "rationale": "Owner values the actor model and OTP supervision of long-lived watchers (criterion 9); ADR-0003 allows this choice",
+      "to_change_id": "53002cea-bbae-49f5-9d47-bd2825b7041e",
       "weight": 1.0
     },
     "8cb00d5eceb528786d59": {
@@ -630,6 +770,16 @@
       "to_change_id": "0b7fa2c3-2572-4216-8feb-c2847e5b3574",
       "weight": 1.0
     },
+    "b05cd6563315e2cd6427": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T22:05:38.626373-07:00",
+      "edge_id": "b05cd6563315e2cd6427",
+      "edge_type": "rejected",
+      "from_change_id": "2d5aa420-8ee6-42e2-b368-bf3d2fb6ed00",
+      "rationale": "Owner keeps the graph public with the repo; no background service",
+      "to_change_id": "e56f4d88-ad28-4738-87e3-f01db90b6abf",
+      "weight": 1.0
+    },
     "b3ccf6671afa8eb50d3c": {
       "author": "Christopher Chalcraft",
       "created_at": "2026-12-17T15:53:53.797534-07:00",
@@ -710,6 +860,16 @@
       "to_change_id": "e585340d-eeb9-4619-a6a1-574dea140268",
       "weight": 1.0
     },
+    "c528bdf2e8544883c4c1": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:28:50.151049-07:00",
+      "edge_id": "c528bdf2e8544883c4c1",
+      "edge_type": "rejected",
+      "from_change_id": "d5fe9086-d7c0-468c-bb7e-33bd21ac721a",
+      "rationale": "A second store would compete with the hash-chained log",
+      "to_change_id": "f79d4362-d12e-43b3-9127-367aab63894a",
+      "weight": 1.0
+    },
     "c75241ab94e1ffb8cdda": {
       "author": "Christopher Chalcraft",
       "created_at": "2026-12-17T15:54:25.586413-07:00",
@@ -728,6 +888,26 @@
       "from_change_id": "d93962fe-254b-451f-a7d8-c4b17d629710",
       "rationale": "the gate meets a required trailer",
       "to_change_id": "0e44c1ab-9ec4-4f43-bf1b-8c7d0311dae4",
+      "weight": 1.0
+    },
+    "caf6474554b6a34a4521": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T22:05:38.243973-07:00",
+      "edge_id": "caf6474554b6a34a4521",
+      "edge_type": "leads_to",
+      "from_change_id": "87e3b2c9-55c6-4834-8240-064b67c3a55c",
+      "rationale": "approach",
+      "to_change_id": "4e003293-587f-4f53-a812-c9738d9508ed",
+      "weight": 1.0
+    },
+    "ce3a7645f62a66598541": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:33:54.105316-07:00",
+      "edge_id": "ce3a7645f62a66598541",
+      "edge_type": "leads_to",
+      "from_change_id": "df97e597-6575-40cf-b9fa-1b22ce7c4dad",
+      "rationale": "Result",
+      "to_change_id": "b1f300fa-e0fe-450d-8570-b384c4b04713",
       "weight": 1.0
     },
     "cee7d61bfc56754157d8": {
@@ -790,6 +970,16 @@
       "to_change_id": "8ddc1cd9-59b0-454f-bf39-c0131c382656",
       "weight": 1.0
     },
+    "db4540707366043dd28f": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:41:55.200425-07:00",
+      "edge_id": "db4540707366043dd28f",
+      "edge_type": "leads_to",
+      "from_change_id": "53002cea-bbae-49f5-9d47-bd2825b7041e",
+      "rationale": "Contract tightening required by ADR-0003",
+      "to_change_id": "7e1ba91c-d231-4416-8f9b-99b3ee27dfc9",
+      "weight": 1.0
+    },
     "db91c1097321ba3de33e": {
       "author": "Christopher Chalcraft",
       "created_at": "2026-12-17T15:53:26.211518-07:00",
@@ -830,6 +1020,26 @@
       "to_change_id": "8bf882ce-a393-45a9-9210-d063b28c1adc",
       "weight": 1.0
     },
+    "e178fd8b03f36b7c03bc": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:33:53.658878-07:00",
+      "edge_id": "e178fd8b03f36b7c03bc",
+      "edge_type": "leads_to",
+      "from_change_id": "53002cea-bbae-49f5-9d47-bd2825b7041e",
+      "rationale": "Records the runtime decision",
+      "to_change_id": "df97e597-6575-40cf-b9fa-1b22ce7c4dad",
+      "weight": 1.0
+    },
+    "e3a2b2d463e7b223b8f0": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:37:49.668899-07:00",
+      "edge_id": "e3a2b2d463e7b223b8f0",
+      "edge_type": "leads_to",
+      "from_change_id": "53002cea-bbae-49f5-9d47-bd2825b7041e",
+      "rationale": "First prerequisite in ADR-0003's owner decision",
+      "to_change_id": "75f7d09e-7e82-492c-9a50-44b8f32d0167",
+      "weight": 1.0
+    },
     "e6533023a90aafc2ee3d": {
       "author": "Christopher Chalcraft",
       "created_at": "2026-12-17T15:54:18.221813-07:00",
@@ -868,6 +1078,16 @@
       "from_change_id": "983e79b6-14dd-40fc-9072-2daedbace799",
       "rationale": "implements ADR-0001",
       "to_change_id": "67cd5b62-612e-475c-91a5-a704ec5d09d1",
+      "weight": 1.0
+    },
+    "ede2a16794301cf8c9f8": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T22:05:38.350261-07:00",
+      "edge_id": "ede2a16794301cf8c9f8",
+      "edge_type": "leads_to",
+      "from_change_id": "87e3b2c9-55c6-4834-8240-064b67c3a55c",
+      "rationale": "approach",
+      "to_change_id": "2d5aa420-8ee6-42e2-b368-bf3d2fb6ed00",
       "weight": 1.0
     },
     "ee6f44c5c5fd5aaf24b7": {
@@ -948,6 +1168,16 @@
       "from_change_id": "339b5fdd-e1e6-4f26-811b-3623392a8380",
       "rationale": "same scoring basis, corrected",
       "to_change_id": "1c781944-f355-45c8-82c3-a282d913b45a",
+      "weight": 1.0
+    },
+    "fea6c05bfe707cc4e307": {
+      "author": "Christopher Chalcraft",
+      "created_at": "2026-12-17T21:28:49.687658-07:00",
+      "edge_id": "fea6c05bfe707cc4e307",
+      "edge_type": "leads_to",
+      "from_change_id": "442384df-328c-4b3a-b831-cae5eccda01a",
+      "rationale": "Where Jido sits",
+      "to_change_id": "4db469d5-6e8d-4a85-b03e-f34500d4c75d",
       "weight": 1.0
     },
     "ffb0bb5130b7d672bf3e": {
@@ -1155,6 +1385,19 @@
       "title": "Elixir: record spike notes, cold start and the agent-ergonomics log",
       "updated_at": "2026-12-17T15:54:21.086127-07:00"
     },
+    "2d5aa420-8ee6-42e2-b368-bf3d2fb6ed00": {
+      "author": "Christopher Chalcraft",
+      "change_id": "2d5aa420-8ee6-42e2-b368-bf3d2fb6ed00",
+      "created_at": "2026-12-17T22:05:38.087601-07:00",
+      "metadata": {
+        "branch": "main",
+        "confidence": 60
+      },
+      "node_type": "option",
+      "status": "rejected",
+      "title": "Link the tutorial and move to a local deciduous server",
+      "updated_at": "2026-12-17T22:05:38.800631-07:00"
+    },
     "307c49fb-4c43-45a6-9319-62093907474b": {
       "author": "Christopher Chalcraft",
       "change_id": "307c49fb-4c43-45a6-9319-62093907474b",
@@ -1229,6 +1472,46 @@
       "title": "Functional core, append-only event log, CLI-first shells",
       "updated_at": "2026-12-17T15:53:22.927540-07:00"
     },
+    "442384df-328c-4b3a-b831-cae5eccda01a": {
+      "author": "Christopher Chalcraft",
+      "change_id": "442384df-328c-4b3a-b831-cae5eccda01a",
+      "created_at": "2026-12-17T21:28:34.304327-07:00",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85,
+        "prompt": "I am curious on the architecture. I think it might be good to keep elixir as the main orchestrator of all the different factories using jido. I might plan to build a front end in effect ts and then call out to an mcp server which is the elixir app that is doing this. Thoughts?"
+      },
+      "node_type": "goal",
+      "status": "pending",
+      "title": "Settle the runtime: Elixir/OTP core with Jido orchestrating factories",
+      "updated_at": "2026-12-17T21:28:34.304327-07:00"
+    },
+    "4db469d5-6e8d-4a85-b03e-f34500d4c75d": {
+      "author": "Christopher Chalcraft",
+      "change_id": "4db469d5-6e8d-4a85-b03e-f34500d4c75d",
+      "created_at": "2026-12-17T21:28:49.358940-07:00",
+      "metadata": {
+        "branch": "main",
+        "confidence": 75
+      },
+      "node_type": "option",
+      "status": "completed",
+      "title": "Jido orchestrates factories; state is a projection of the event log",
+      "updated_at": "2026-12-17T21:28:50.477621-07:00"
+    },
+    "4e003293-587f-4f53-a812-c9738d9508ed": {
+      "author": "Christopher Chalcraft",
+      "change_id": "4e003293-587f-4f53-a812-c9738d9508ed",
+      "created_at": "2026-12-17T22:05:37.959895-07:00",
+      "metadata": {
+        "branch": "main",
+        "confidence": 80
+      },
+      "node_type": "option",
+      "status": "completed",
+      "title": "Link the tutorial; keep no-server mode and tracked graph.json",
+      "updated_at": "2026-12-17T22:05:38.711733-07:00"
+    },
     "5032c24e-679f-4c00-bc07-829c1333e5b0": {
       "author": "Christopher Chalcraft",
       "change_id": "5032c24e-679f-4c00-bc07-829c1333e5b0",
@@ -1238,9 +1521,9 @@
         "branch": "main"
       },
       "node_type": "option",
-      "status": "pending",
+      "status": "completed",
       "title": "Adopt Elixir/OTP and build the thin-client CLI first",
-      "updated_at": "2026-12-17T02:26:10-07:00"
+      "updated_at": "2026-12-17T21:28:49.013136-07:00"
     },
     "527376cb-a461-4dd2-aaa3-3a27fddffa1b": {
       "author": "Christopher Chalcraft",
@@ -1261,6 +1544,19 @@
       "status": "completed",
       "title": "Effect: CLI, tick, daemon REST/cron and MCP over shared operations",
       "updated_at": "2026-12-17T15:53:51.344490-07:00"
+    },
+    "53002cea-bbae-49f5-9d47-bd2825b7041e": {
+      "author": "Christopher Chalcraft",
+      "change_id": "53002cea-bbae-49f5-9d47-bd2825b7041e",
+      "created_at": "2026-12-17T21:28:48.358004-07:00",
+      "metadata": {
+        "branch": "main",
+        "confidence": 80
+      },
+      "node_type": "decision",
+      "status": "completed",
+      "title": "Choose Elixir/OTP for the core, by judgment over the 84-77 score",
+      "updated_at": "2026-12-17T21:33:54.366530-07:00"
     },
     "5404ae0a-97c9-4f1c-adc8-9374d18b3392": {
       "author": "Christopher Chalcraft",
@@ -1284,9 +1580,9 @@
         "branch": "main"
       },
       "node_type": "option",
-      "status": "pending",
+      "status": "rejected",
       "title": "Adopt Effect 4 on Bun, durability in the event log",
-      "updated_at": "2026-12-17T02:26:10-07:00"
+      "updated_at": "2026-12-17T21:28:48.896787-07:00"
     },
     "5e4fd2ac-41c7-4e41-8658-7624794c1990": {
       "author": "Christopher Chalcraft",
@@ -1399,6 +1695,24 @@
       "title": "Review: two criteria were counted on different bases, and the 3-point margin rested on that",
       "updated_at": "2026-12-17T02:18:53-07:00"
     },
+    "75f7d09e-7e82-492c-9a50-44b8f32d0167": {
+      "author": "Christopher Chalcraft",
+      "change_id": "75f7d09e-7e82-492c-9a50-44b8f32d0167",
+      "created_at": "2026-12-17T21:37:49.550290-07:00",
+      "metadata": {
+        "branch": "test/non-approver-controls",
+        "commit": "409466cf422e3c94df21e930d3af9db5ebc4822c6760e857f0aec5929241e88f",
+        "confidence": 90,
+        "files": [
+          "tests/acceptance/controls.bats",
+          "docs/cli-contract.md"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Add acceptance tests: non-approver human cannot lift a kill or relax a mode",
+      "updated_at": "2026-12-17T21:37:50.104536-07:00"
+    },
     "76c7c9d5-90af-411d-a4a5-b7114839dbd1": {
       "author": "Christopher Chalcraft",
       "change_id": "76c7c9d5-90af-411d-a4a5-b7114839dbd1",
@@ -1459,6 +1773,20 @@
       "title": "Server-first: a REST service as the only surface",
       "updated_at": "2026-12-17T15:53:23.660344-07:00"
     },
+    "7e1ba91c-d231-4416-8f9b-99b3ee27dfc9": {
+      "author": "Christopher Chalcraft",
+      "change_id": "7e1ba91c-d231-4416-8f9b-99b3ee27dfc9",
+      "created_at": "2026-12-17T21:41:54.978748-07:00",
+      "description": "Owner chose 2026-12-17. MCP serves agents; matches cos_kill_on. Elixir spike currently writes human:cli.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85
+      },
+      "node_type": "decision",
+      "status": "pending",
+      "title": "Contract reading: MCP intake records agent:mcp",
+      "updated_at": "2026-12-17T21:41:54.978748-07:00"
+    },
     "84d4f881-a40e-4e94-a66a-cc0787bb99b3": {
       "author": "Christopher Chalcraft",
       "change_id": "84d4f881-a40e-4e94-a66a-cc0787bb99b3",
@@ -1484,6 +1812,20 @@
       "status": "rejected",
       "title": "Decide the runtime without a spike",
       "updated_at": "2026-12-17T15:53:42.853444-07:00"
+    },
+    "87e3b2c9-55c6-4834-8240-064b67c3a55c": {
+      "author": "Christopher Chalcraft",
+      "change_id": "87e3b2c9-55c6-4834-8240-064b67c3a55c",
+      "created_at": "2026-12-17T22:05:37.821288-07:00",
+      "metadata": {
+        "branch": "main",
+        "confidence": 90,
+        "prompt": "Did I reference https://deciduous.dev/tutorial/index.html in this project? I would like to use that as well"
+      },
+      "node_type": "goal",
+      "status": "completed",
+      "title": "Reference the deciduous tutorial as the agents' guide, staying no-server",
+      "updated_at": "2026-12-17T22:07:33.867595-07:00"
     },
     "8bf882ce-a393-45a9-9210-d063b28c1adc": {
       "author": "Christopher Chalcraft",
@@ -1568,6 +1910,19 @@
       "title": "How should decisions survive across agent sessions?",
       "updated_at": "2026-12-17T15:53:15.686162-07:00"
     },
+    "997a3d9c-30b2-4518-8db2-3a16a61e9e65": {
+      "author": "Christopher Chalcraft",
+      "change_id": "997a3d9c-30b2-4518-8db2-3a16a61e9e65",
+      "created_at": "2026-12-17T22:07:33.454952-07:00",
+      "metadata": {
+        "branch": "main",
+        "confidence": 95
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "Tutorial linked; merged to local main, just check green",
+      "updated_at": "2026-12-17T22:07:33.454952-07:00"
+    },
     "9bac540d-1f3e-4845-a9a9-d558119f89e5": {
       "author": "Christopher Chalcraft",
       "change_id": "9bac540d-1f3e-4845-a9a9-d558119f89e5",
@@ -1626,6 +1981,33 @@
       "title": "Merge the spike results to main (PR #4)",
       "updated_at": "2026-12-17T15:54:44.253970-07:00"
     },
+    "b1f300fa-e0fe-450d-8570-b384c4b04713": {
+      "author": "Christopher Chalcraft",
+      "change_id": "b1f300fa-e0fe-450d-8570-b384c4b04713",
+      "created_at": "2026-12-17T21:33:53.974304-07:00",
+      "metadata": {
+        "branch": "docs/runtime-decision",
+        "confidence": 95
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "ADRs committed on docs/runtime-decision; just check green, leak scan clean",
+      "updated_at": "2026-12-17T21:33:53.974304-07:00"
+    },
+    "b9ab9fc9-6351-42b5-bcf9-7dce292a7bb3": {
+      "author": "Christopher Chalcraft",
+      "change_id": "b9ab9fc9-6351-42b5-bcf9-7dce292a7bb3",
+      "created_at": "2026-12-17T21:41:55.084262-07:00",
+      "description": "Owner chose 2026-12-17. Only gate.answered carries the human; follow-on station and item.done events are system. Elixir spike currently writes human:<approver>.",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85
+      },
+      "node_type": "decision",
+      "status": "pending",
+      "title": "Contract reading: events after a gate answer record system",
+      "updated_at": "2026-12-17T21:41:55.084262-07:00"
+    },
     "ba49fc67-d1e8-4948-a4df-e7464173b1d6": {
       "author": "Christopher Chalcraft",
       "change_id": "ba49fc67-d1e8-4948-a4df-e7464173b1d6",
@@ -1638,6 +2020,24 @@
       "status": "completed",
       "title": "Reconsidering the scoring basis for the runtime spike",
       "updated_at": "2026-12-17T15:55:15.783887-07:00"
+    },
+    "bab05727-35a7-4b5f-9b01-d7fc1ff12b99": {
+      "author": "Christopher Chalcraft",
+      "change_id": "bab05727-35a7-4b5f-9b01-d7fc1ff12b99",
+      "created_at": "2026-12-17T22:07:33.258858-07:00",
+      "metadata": {
+        "branch": "docs/deciduous-tutorial",
+        "commit": "dbe6c29940f370f2dc617369f09bbffbf1f95e6f4ea0c81a288e3e4726c44ed0",
+        "confidence": 90,
+        "files": [
+          "AGENTS.md",
+          ".agents/behaviors/decision-recording/BEHAVIOR.md"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Link the deciduous tutorial from AGENTS.md and decision-recording",
+      "updated_at": "2026-12-17T22:07:33.689412-07:00"
     },
     "bcd00b34-214e-4717-b322-440ead6f2ecb": {
       "author": "Christopher Chalcraft",
@@ -1664,6 +2064,19 @@
       "status": "completed",
       "title": "How to keep a public repo free of private context?",
       "updated_at": "2026-12-17T15:53:31.593835-07:00"
+    },
+    "c2031d49-2d3b-4e11-88be-d90eed6f7de1": {
+      "author": "Christopher Chalcraft",
+      "change_id": "c2031d49-2d3b-4e11-88be-d90eed6f7de1",
+      "created_at": "2026-12-17T21:37:49.783523-07:00",
+      "metadata": {
+        "branch": "test/non-approver-controls",
+        "confidence": 95
+      },
+      "node_type": "outcome",
+      "status": "completed",
+      "title": "Elixir spike passes 48/48; Effect spike fails both new tests",
+      "updated_at": "2026-12-17T21:37:49.783523-07:00"
     },
     "c2fcc0cf-ee95-4a96-8217-d50900052f1f": {
       "author": "Christopher Chalcraft",
@@ -1756,6 +2169,19 @@
       "title": "Durability came from ADR-0002's event log and lease, not from either runtime",
       "updated_at": "2026-12-17T01:45:48-07:00"
     },
+    "d5fe9086-d7c0-468c-bb7e-33bd21ac721a": {
+      "author": "Christopher Chalcraft",
+      "change_id": "d5fe9086-d7c0-468c-bb7e-33bd21ac721a",
+      "created_at": "2026-12-17T21:28:49.244355-07:00",
+      "metadata": {
+        "branch": "main",
+        "confidence": 30
+      },
+      "node_type": "option",
+      "status": "rejected",
+      "title": "Jido orchestrates factories with its own persistence",
+      "updated_at": "2026-12-17T21:28:50.373433-07:00"
+    },
     "d6373bdf-ab4c-4bfe-9fbd-4ddd6d7a64bd": {
       "author": "Christopher Chalcraft",
       "change_id": "d6373bdf-ab4c-4bfe-9fbd-4ddd6d7a64bd",
@@ -1823,6 +2249,25 @@
       "title": "Elixir: ops, CLI, daemon (Oban Lite + Cron, Bandit) and hand-rolled MCP",
       "updated_at": "2026-12-17T15:54:19.256324-07:00"
     },
+    "df97e597-6575-40cf-b9fa-1b22ce7c4dad": {
+      "author": "Christopher Chalcraft",
+      "change_id": "df97e597-6575-40cf-b9fa-1b22ce7c4dad",
+      "created_at": "2026-12-17T21:33:53.549937-07:00",
+      "metadata": {
+        "branch": "docs/runtime-decision",
+        "commit": "76da06ae54365f4f9a92f7920fc522610fcc587c42b6694033c3fa1d380bd397",
+        "confidence": 90,
+        "files": [
+          "docs/adr/0003-runtime-chosen-by-spike.md",
+          "docs/adr/0004-jido-orchestrates-factories-over-the-event-log.md",
+          "devenv.nix"
+        ]
+      },
+      "node_type": "action",
+      "status": "completed",
+      "title": "Accept ADR-0003 (Elixir/OTP) and draft ADR-0004 (Jido over the event log)",
+      "updated_at": "2026-12-17T21:33:54.226875-07:00"
+    },
     "e2a72201-581d-4716-9bdf-e767c9e71673": {
       "author": "Christopher Chalcraft",
       "change_id": "e2a72201-581d-4716-9bdf-e767c9e71673",
@@ -1854,6 +2299,19 @@
       "status": "completed",
       "title": "Elixir: event store, lease with an unlinked heartbeat, and tick",
       "updated_at": "2026-12-17T15:54:17.534995-07:00"
+    },
+    "e56f4d88-ad28-4738-87e3-f01db90b6abf": {
+      "author": "Christopher Chalcraft",
+      "change_id": "e56f4d88-ad28-4738-87e3-f01db90b6abf",
+      "created_at": "2026-12-17T22:05:38.450660-07:00",
+      "metadata": {
+        "branch": "main",
+        "confidence": 85
+      },
+      "node_type": "decision",
+      "status": "completed",
+      "title": "Stay no-server; reference the tutorial",
+      "updated_at": "2026-12-17T22:07:33.774978-07:00"
     },
     "e585340d-eeb9-4619-a6a1-574dea140268": {
       "author": "Christopher Chalcraft",
@@ -1902,6 +2360,19 @@
       "title": "Elixir variant: 46/46, kill -9 resume 20/20, 2,188 lines, 32 MB release, ~850 ms cold start",
       "updated_at": "2026-12-17T01:29:07-07:00"
     },
+    "f174406e-ef92-4023-832c-dd23b4f6d43d": {
+      "author": "Christopher Chalcraft",
+      "change_id": "f174406e-ef92-4023-832c-dd23b4f6d43d",
+      "created_at": "2026-12-17T21:28:49.129404-07:00",
+      "metadata": {
+        "branch": "main",
+        "confidence": 70
+      },
+      "node_type": "option",
+      "status": "rejected",
+      "title": "Jido only at the agent step; OTP and the tick orchestrate",
+      "updated_at": "2026-12-17T21:28:50.258444-07:00"
+    },
     "f4c8803e-2f41-480b-8614-3ac985976f5a": {
       "author": "Christopher Chalcraft",
       "change_id": "f4c8803e-2f41-480b-8614-3ac985976f5a",
@@ -1914,6 +2385,32 @@
       "status": "completed",
       "title": "ADR-0003 recommends Effect 4 on Bun and stays Proposed for the owner",
       "updated_at": "2026-12-17T02:26:10-07:00"
+    },
+    "f79d4362-d12e-43b3-9127-367aab63894a": {
+      "author": "Christopher Chalcraft",
+      "change_id": "f79d4362-d12e-43b3-9127-367aab63894a",
+      "created_at": "2026-12-17T21:28:49.802179-07:00",
+      "metadata": {
+        "branch": "main",
+        "confidence": 75
+      },
+      "node_type": "decision",
+      "status": "completed",
+      "title": "Jido agent per factory, rebuilt from the event fold",
+      "updated_at": "2026-12-17T21:33:54.485318-07:00"
+    },
+    "f9ac4988-df97-433e-bd18-649c6680308d": {
+      "author": "Christopher Chalcraft",
+      "change_id": "f9ac4988-df97-433e-bd18-649c6680308d",
+      "created_at": "2026-12-17T21:28:50.594520-07:00",
+      "metadata": {
+        "branch": "main",
+        "confidence": 90
+      },
+      "node_type": "observation",
+      "status": "completed",
+      "title": "UI deferred: a future UI must use REST, not MCP, because MCP cannot answer gates",
+      "updated_at": "2026-12-17T21:28:50.594520-07:00"
     },
     "fe72a2de-6dd5-4d99-b2c6-fb48064082fc": {
       "author": "Christopher Chalcraft",
