@@ -113,8 +113,9 @@ Effect of mode on a tick:
 - `enforce`: runs everything.
 
 **Stopping is free, starting needs a human.** Any actor, including an agent, may set `kill on`. Only
-a human may set `kill off` or make a mode less strict. A refused change appends `control.refused`
-and exits 6.
+a human may set `kill off` or make a mode less strict, and a human is an id in some loaded pack's
+`approvers` (see Actors); any other id is refused like an agent. A refused change appends
+`control.refused` and exits 6.
 
 ## Storage
 

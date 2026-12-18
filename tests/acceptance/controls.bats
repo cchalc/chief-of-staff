@@ -73,6 +73,26 @@ now_iso() { date -u +%Y-%m-%dT%H:%M:%S.000Z; }
   [ "$status" -eq 6 ]
 }
 
+@test "a human id in no pack's approvers may not lift a kill" {
+  cos kill on --as owner > /dev/null
+  run --separate-stderr cos kill off --as stranger
+  [ "$status" -eq 6 ]
+  [ "$(jq -r .error.code <<< "$stderr")" = refused ]
+  [ "$(sql "SELECT count(*) FROM events WHERE stream = 'controls' AND type = 'control.refused'")" -eq 1 ]
+  run --separate-stderr cos tick
+  [ "$status" -eq 4 ]
+}
+
+@test "a human id in no pack's approvers may not relax the mode" {
+  id=$(intake_hello)
+  cos mode shadow --as owner > /dev/null
+  run --separate-stderr cos mode enforce --as stranger
+  [ "$status" -eq 6 ]
+  [ "$(sql "SELECT count(*) FROM events WHERE stream = 'controls' AND type = 'control.refused'")" -eq 1 ]
+  cos tick > /dev/null
+  [ "$(state_of "$id")" = ready ]
+}
+
 @test "a malformed global control fails closed" {
   id=$(intake_hello)
   sql "INSERT INTO controls VALUES ('global', 'mode', 'banana', 'human:test', '$(now_iso)')"
