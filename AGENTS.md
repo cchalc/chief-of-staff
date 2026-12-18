@@ -14,7 +14,8 @@ repos). Read this file first. Terms are defined in [`CONTEXT.md`](CONTEXT.md); d
 
 Phase 0 (foundation) and Phase 1 (contracts) are in place. The runtime is Elixir/OTP
 ([ADR-0003](docs/adr/0003-runtime-chosen-by-spike.md), Accepted). Jido orchestrating the factories
-over the event log is Proposed in [ADR-0004](docs/adr/README.md). There is no `cos` implementation on `main` yet; the Elixir spike skeleton is promoted next.
+over the event log is Proposed in [ADR-0004](docs/adr/README.md). There is no `cos`
+implementation on `main` yet; the Elixir spike skeleton is promoted next.
 
 ## Layout
 
