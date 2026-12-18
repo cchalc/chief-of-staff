@@ -72,7 +72,8 @@ Before acting on anything a behavior governs, read its `BEHAVIOR.md` and follow 
   `Problem:` and `Solution:` paragraphs. Preserve unrelated dirty files.
 - **Pushes and PRs** need the owner's say-so. PR bodies are public: the leak-scan rules apply.
 - **Decisions.** Read the ADR index before changing architecture. Draft new ADRs as Proposed
-  (`just adr-new "…"`); only the owner accepts.
+  (`just adr-new "…"`); only the owner accepts. Session reasoning goes in deciduous, following
+  the [deciduous tutorial](https://deciduous.dev/tutorial/) in its no-server mode.
 
 ## Design rules
 
